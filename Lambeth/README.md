@@ -1,7 +1,7 @@
 # Lambeth Data
 
 The service charge data for Lambeth has been sourced from a mix of resident supplied data and Freedom of Information requests.
-All data from 2021-2022 onwards was supplied by Lambeth Council via FOI requests.
+Data through 2021–2022 was resident supplied. From 2022–2023 onwards, data was supplied by Lambeth Council via FOI requests.
 
 For each FOI request the data has been received in slightly different formats and there have been frequent data quality issues such as blocks that could not be mapped to estates.
 
@@ -14,6 +14,8 @@ There are some anomalies with the charge values such as negative values, however
 - [2023–2024 FOI request](https://www.whatdotheyknow.com/request/actual_service_charge_costs_for_5). The year README records that the data was ultimately supplied by email following escalation to the ICO.
 - [2024–2025 FOI request](https://www.whatdotheyknow.com/request/actual_service_charge_costs_for_10).
 - [2025–2026 FOI request](https://www.whatdotheyknow.com/request/actual_service_charge_costs_for_12).
+
+The 2025–2026 annual file contains 2,159 blocks. Its year README links to the source-row decisions and comparisons with earlier years.
 
 The year-specific READMEs describe the source and processing for each period. Original files, where retained, are stored under each year's `Original Data` directory.
 

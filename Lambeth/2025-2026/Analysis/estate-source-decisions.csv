@@ -1,0 +1,257 @@
+﻿Estate_Code,Source_Record,Source_Estate_Name,Source_RV,Nonzero_Services,Selected,Selected_Record,Decision
+EB030,2,Clarke House Flats,3909,4,yes,2,Only supplied row
+EA047,3,Gaskell Street Estate,44452,5,yes,3,Only supplied row
+EA082,4,Nelsons Row Estate,40613,4,yes,4,Only supplied row
+EA052,5,Hemans Estate,51304,5,yes,5,Only supplied row
+EA105,6,Spurgeon Estate,87117,5,yes,6,Only supplied row
+EB113,7,Tradescant Estate,2570,3,yes,7,Only supplied row
+EA027,8,Clapham Manor Estate,67122,5,yes,8,Most complete supplied row; never sum repeated costs
+EA027,23,Clapham Manor Estate,67122,0,no,8,Repeated estate record; fuller row retained
+EA027,26,Clapham Manor Estate,67122,3,no,8,Repeated estate record; fuller row retained
+EA027,244,Clapham Manor Estate,67122,2,no,8,Repeated estate record; fuller row retained
+EA029,9,Clapham Road Estate,45690,5,yes,9,Only supplied row
+EB121,10,Zaire Court Estate,1696,4,yes,10,Only supplied row
+EB018,11,Candide Lodge Estate,1051,4,yes,11,Only supplied row
+EB026,12,Chelsham House Estate,3624,3,yes,12,Only supplied row
+EB009,13,Bentley Court Flats,1772,3,yes,13,Only supplied row
+EB088,14,Orlando Court Flats,1415,3,yes,14,Only supplied row
+EA051,15,Heath Road Estate,88017,5,yes,15,Only supplied row
+EB072,16,Lambourn Court Flats,1541,3,yes,16,Only supplied row
+EA126,17,William Bonney Estate,40859,5,yes,17,Only supplied row
+EB112,18,Thorne Rd Estate,4812,1,yes,18,Only supplied row
+EB025,19,Charlotte Row Flats,4871,4,yes,19,Only supplied row
+ENCS5,20,Cs5 Non-Estate,29119,0,yes,20,Only supplied row
+EB011,21,Bobbin Close Flats,5824,4,yes,21,Only supplied row
+ENCS6,22,Cs6 Non-Estate,22132,0,yes,22,Only supplied row
+ENCS4,24,Cs4 Non-Estate,40567,0,yes,24,Only supplied row
+EB044,25,Emily Mansions Estate,2205,1,yes,25,Only supplied row
+EB019,27,Carlton Mansions Estate,2151,4,yes,27,Only supplied row
+EA096,28,Rusper Court Estate,16682,5,yes,28,Only supplied row
+EA079,29,Mursell Estate,112685,5,yes,29,Only supplied row
+EA104,30,Springfield Estate,205142,5,yes,30,Only supplied row
+EA068,31,Larkhall Estate,78970,5,yes,31,Only supplied row
+EA125,32,Willard Estate,28129,5,yes,32,Only supplied row
+EB114,33,Union Road Estate,7248,4,yes,33,Only supplied row
+EA123,34,Westbury Estate,62460,5,yes,34,Only supplied row
+EA074,35,Macaulay Estate,20905,5,yes,35,Only supplied row
+EA048,36,Gauden Estate,21464,4,yes,36,Only supplied row
+EA044,37,Fenwick Estate,99884,5,yes,37,Most complete supplied row; never sum repeated costs
+EA044,250,Fenwick Estate,99884,0,no,37,Repeated estate record; fuller row retained
+EB075,38,Lilford Road Flats,2478,3,yes,38,Only supplied row
+EA070,39,Lilford Estate,49185,5,yes,39,Only supplied row
+EA020,40,Canterbury Gardens Estate,69612,6,yes,40,Only supplied row
+EA086,41,Paulet Road Estate,27428,6,yes,41,Only supplied row
+ENNL7,42,Nl7 Non-Estate,107430,0,yes,42,Only supplied row
+EB053,43,Gordon Grove Flats,4688,2,yes,43,Only supplied row
+EB106,44,Southwell Road Flats,4820,3,yes,44,Only supplied row
+EB062,45,Herne Hill Road Flats,1212,3,yes,45,Most complete supplied row; never sum repeated costs
+EB062,251,Herne Hill Road Flats,1212,0,no,45,Repeated estate record; fuller row retained
+EB094,46,Rollscourt Avenue Flats,3040,4,yes,46,Only supplied row
+EA072,47,Lothian Estate,22523,6,yes,47,Only supplied row
+ENPA1,48,Pa1 Non-Estate,46019,0,yes,48,Only supplied row
+EB043,49,Elliot Road Estate,4720,3,yes,49,Only supplied row
+EB017,50,Calidore Close Estate,12733,5,yes,50,Only supplied row
+ENBR3,51,Br3 Non-Estate,75156,0,yes,51,Only supplied row
+ENBR5,52,Br5 Non-Estate,46726,0,yes,52,Only supplied row
+EA103,53,Southwyck House Estate,52320,4,yes,53,Only supplied row
+EA002,54,Angell Park Gardens Estate,23354,1,no,55,Repeated estate record; fuller row retained
+EA002,55,Angell Park Gardens Estate,23354,5,yes,55,Most complete supplied row; never sum repeated costs
+EA081,56,Myatts Field South Estate,91987,6,yes,56,Only supplied row
+EA090,57,Railton Road Estate,23445,4,yes,57,Only supplied row
+EA056SV,58,Holland Town Estate Sv,54744,5,yes,58,Only supplied row
+EA037,59,Cressingham Gardens Estate,73964,5,yes,59,Most complete supplied row; never sum repeated costs
+EA037,252,Cressingham Gardens Estate,73964,0,no,59,Repeated estate record; fuller row retained
+EA059,60,Hurst Street Estate,35516,5,yes,60,Only supplied row
+EB115,61,Virginia Walk Estate,4592,4,yes,61,Only supplied row
+EB027,62,Cherry Laurel Walk Estate,4202,2,yes,62,Only supplied row
+EB087,63,Oborne Close Flats,7280,5,yes,63,Only supplied row
+ENBR7,64,Br7 Non-Estate,40187,0,yes,64,Only supplied row
+ENBR2,65,Br2 Non-Estate,53176,0,yes,65,Only supplied row
+ENNL6,66,Nl6 Non-Estate,79882,0,yes,66,Only supplied row
+EB061,67,Herne Hill Flats,5388,4,yes,67,Only supplied row
+EA078,68,Minet Estate,23498,2,yes,68,Only supplied row
+EB077,69,Mackie Estate,6448,4,yes,69,Only supplied row
+EA095,70,Rushcroft Road Estate,4736,2,yes,70,Most complete supplied row; never sum repeated costs
+EA095,71,Rushcroft Road Estate,4736,1,no,70,Repeated estate record; fuller row retained
+ENHT1,72,Ht1 Non-Estate,18100,0,yes,72,Only supplied row
+EA115,73,Tulse Hill Estate,225515,5,yes,73,Only supplied row
+EA018,74,Brockwell Park Estate,19089,5,yes,74,Only supplied row
+EA077,75,Meath Estate,14978,4,yes,75,Only supplied row
+EA046,76,Foxley Road Estate,2783,3,yes,76,Most complete supplied row; never sum repeated costs
+EA046,77,Foxley Road Estate,2783,2,no,76,Repeated estate record; fuller row retained
+EA053,78,Hertford Estate,44031,6,yes,78,Only supplied row
+EA011,79,Bloomfield Estate,27966,1,yes,79,Only supplied row
+ENNO4,80,No4 Non-Estate,27297,0,yes,80,Only supplied row
+EA088,81,Portobello Estate,65578,5,yes,81,Most complete supplied row; never sum repeated costs
+EA088,85,Portobello Estate,65578,0,no,81,Repeated estate record; fuller row retained
+EB108,82,St Gothard Road Estate,9912,4,yes,82,Only supplied row
+EA107,83,St Louis Estate,8907,4,yes,83,Only supplied row
+EB100,84,Sanders House Estate,9040,4,yes,84,Only supplied row
+EA055,86,Holderness Estate,45666,5,yes,86,Most complete supplied row; never sum repeated costs
+EA055,253,Holderness Estate,45666,0,no,86,Repeated estate record; fuller row retained
+EA045,87,Fern Lodge Estate,53045,5,yes,87,Only supplied row
+ENNO2,88,No2 Non-Estate,69110,0,yes,88,Most complete supplied row; never sum repeated costs
+ENNO2,132,No2 Non-Estate,69110,0,no,88,Repeated estate record; fuller row retained
+EB051,89,Gipsy Road Flats,1644,2,yes,89,Only supplied row
+ENNO3,90,No3 Non-Estate,72549,0,yes,90,Only supplied row
+EA007,91,Bentons Lane Estate,40014,5,yes,91,Only supplied row
+EB118,92,Windsor Close Estate,13406,5,yes,92,Only supplied row
+EB031,93,Claylands Court Estate,5586,5,yes,93,Only supplied row
+EA024,94,Charters Close Estate,21738,5,yes,94,Only supplied row
+EB095,95,Rommany Court Estate,3054,3,yes,95,Only supplied row
+EA023,96,Central Hill Estate,104731,5,yes,96,Most complete supplied row; never sum repeated costs
+EA023,255,Central Hill Estate,104731,0,no,96,Repeated estate record; fuller row retained
+EB120,97,Woodland Close Flats,1212,4,yes,97,Only supplied row
+EB119,98,Wiseman Court Estate,7105,5,yes,98,Only supplied row
+EA119,99,Vincennes Estate,32598,5,yes,99,Most complete supplied row; never sum repeated costs
+EA119,254,Vincennes Estate,32598,0,no,99,Repeated estate record; fuller row retained
+EA093,100,Rosendale Gardens Estate,56238,1,no,101,Repeated estate record; fuller row retained
+EA093,101,Rosendale Gardens Estate,56238,5,yes,101,Most complete supplied row; never sum repeated costs
+ENNO1,102,No1 Non-Estate,39077,0,yes,102,Only supplied row
+EA054,103,Hillside Gardens Estate,16782,4,yes,103,Only supplied row
+EA131,104,York Hill Estate,44238,5,yes,104,Only supplied row
+EB052,105,Gleneldon Road Estate,3672,3,yes,105,Only supplied row
+EB102,106,Somerville Court Estate,4752,3,yes,106,Only supplied row
+EB035,107,Coniston Court Estate,1682,4,yes,107,Only supplied row
+ENST4,108,St4 Non-Estate,133555,0,yes,108,Only supplied row
+EB029,109,Christchurch Road Estate,2384,4,yes,109,Only supplied row
+EB024,110,Charles Mills Court Estat,3102,3,yes,110,Only supplied row
+EB041,111,Douglas Robinson Court Es,2243,4,yes,111,Only supplied row
+EB012,112,Bournevale Road Estate,2071,3,yes,112,Only supplied row
+ENST3,113,St3 Non-Estate,35427,0,yes,113,Only supplied row
+EB107,114,St Anselms Court Estate,10568,5,yes,114,Only supplied row
+EA001,115,Albert Carr Gardens Estate,31880,5,yes,115,Only supplied row
+EB064,116,Hopton Court Estate,1553,1,yes,116,Only supplied row
+EB098,117,Russell Court Estate,9984,5,yes,117,Only supplied row
+EB054,118,Grasmere Road Estate,3864,5,yes,118,Only supplied row
+EB097,119,Roupell Road Estate,5610,3,yes,119,Only supplied row
+EA038,120,Deronda Estate,42585,5,yes,120,Only supplied row
+EB084,121,Norwood Road Estate,2264,3,yes,121,Only supplied row
+EA067,122,Lanercost Close Estate,12167,4,yes,122,Most complete supplied row; never sum repeated costs
+EA067,146,Lanercost Close Estate,12167,0,no,122,Repeated estate record; fuller row retained
+EA067,148,Lanercost Close Estate,12167,1,no,122,Repeated estate record; fuller row retained
+EA067,248,Lanercost Close Estate,12167,3,no,122,Repeated estate record; fuller row retained
+EB117,123,William Brown Court Estat,5880,4,yes,123,Only supplied row
+EB002,124,Alexandra Walk Estate,4925,5,yes,124,Only supplied row
+EB081,125,Maytree Walk Estate,4034,5,yes,125,Only supplied row
+EA129,126,Woodvale Estate,52674,5,yes,126,Only supplied row
+EB109,127,Stanthorpe Close Estate,6345,4,yes,127,Only supplied row
+EA097,128,Ryan Court Estate,15122,4,yes,128,Only supplied row
+EB076,129,Limetree Close Estate,2964,3,yes,129,Only supplied row
+EA014,130,Boscombe Gardens Estate,10346,5,yes,130,Only supplied row
+EA071,131,Linton Grove Estate,35056,5,yes,131,Only supplied row
+EB082,133,Mount Pleasant Estate,7656,5,yes,133,Most complete supplied row; never sum repeated costs
+EB082,134,Mount Pleasant Estate,7656,2,no,133,Repeated estate record; fuller row retained
+EA006,135,Becondale Estate,28490,5,yes,135,Only supplied row
+EA040,136,Dunbar Dunelm Estate,32668,5,yes,136,Only supplied row
+EA050,137,Hainthorpe Estate,42038,5,yes,137,Only supplied row
+EA033,138,Clive Road Estate,25915,5,yes,138,Only supplied row
+EB096,139,Rommany Road Flats,2530,1,yes,139,Only supplied row
+EA065,140,Lairdale Estate,26841,5,yes,140,Only supplied row
+EB056,141,Guernsey Grove Estate,3920,5,yes,141,Only supplied row
+EA116,142,Valley Road Estate,64860,5,yes,142,Only supplied row
+EA008,143,Berridge Road Estate,43439,5,yes,143,Only supplied row
+EB057,144,Hamilton Road Flats,1720,1,yes,144,Only supplied row
+ENNO5,145,No5 Non-Estate,15659,0,yes,145,Only supplied row
+EB034,147,Clytha Court Estate,2670,3,yes,147,Only supplied row
+EB079,149,Maranda Court Estate,1016,0,yes,149,Only supplied row
+ENST1,150,St1 Non-Estate,29218,0,yes,150,Only supplied row
+ENST2,151,St2 Non-Estate,1315,0,yes,151,Only supplied row
+EA069,152,Leigham Court Estate,175220,3,no,156,Repeated estate record; fuller row retained
+EA069,154,Leigham Court Estate,175220,1,no,156,Repeated estate record; fuller row retained
+EA069,155,Leigham Court Estate,175220,0,no,156,Repeated estate record; fuller row retained
+EA069,156,Leigham Court Estate,175220,4,yes,156,Most complete supplied row; never sum repeated costs
+EA069,157,Leigham Court Estate,175220,2,no,156,Repeated estate record; fuller row retained
+EA069,158,No5 Non-Estate,175220,0,no,156,Repeated estate record; fuller row retained
+EA058,153,Hope Park Estate,13930,5,yes,153,Only supplied row
+EB008,159,Belenoyd Court Estate,4933,4,yes,159,Only supplied row
+EA085,160,Palace Road Estate,91356,5,yes,160,Most complete supplied row; never sum repeated costs
+EA085,161,Palace Road Estate,91356,1,no,160,Repeated estate record; fuller row retained
+EA110,162,Streatham Hill Estate,60320,5,yes,162,Only supplied row
+EA098,163,Sackville Estate,47969,5,yes,163,Only supplied row
+EA015,164,Bowlands Road Estate,65983,5,yes,164,Only supplied row
+EB110,165,Teignmouth Close Flats,5040,2,yes,165,Only supplied row
+EA106,166,St Alphonsus Estate,8188,4,yes,166,Only supplied row
+ENBR1,167,Br1 Non-Estate,69395,0,yes,167,Only supplied row
+ENCS7,168,Cs7 Non-Estate,36757,0,yes,168,Only supplied row
+EB068,169,Kings Avenue Flats,2451,4,yes,169,Only supplied row
+EA083,170,Notre Dame Estate,99583,5,yes,170,Only supplied row
+EA061,171,James Hayward Estate,13116,5,yes,171,Only supplied row
+EA099,172,Saxby Road Estate,14427,4,yes,172,Only supplied row
+EB007,173,Barry Court Flats,3218,3,yes,173,Only supplied row
+EB074,174,Lessar Court Flats,6164,4,yes,174,Only supplied row
+EB021,175,Cautley Avenue Flats,5230,5,yes,175,Only supplied row
+EB003,176,Argyll Court Estate,4932,5,yes,176,Only supplied row
+EA012,177,Bonham Estate,26308,5,yes,177,Only supplied row
+ENBR4,178,Br4 Non-Estate,91608,0,yes,178,Only supplied row
+EA101,179,Solon Estate,41035,5,yes,179,Only supplied row
+EA017,180,Brighton Terrace Estate,20993,6,yes,180,Only supplied row
+EB036,181,Conway House Estate,3610,3,yes,181,Only supplied row
+EA032,182,Clarence Avenue Estate,50723,5,yes,182,Only supplied row
+EB067,183,Joseph Powell Estate,3150,4,yes,183,Only supplied row
+EB078,184,Magnolia Place Flats,5656,5,yes,184,Only supplied row
+EA021,185,Carfax Estate,29481,5,yes,185,Only supplied row
+EB089,186,Park Court Flats,4787,4,yes,186,Only supplied row
+EB013,187,Bowater Close Estate,11305,3,yes,187,Most complete supplied row; never sum repeated costs
+EB013,188,Bowater Close Estate,11305,1,no,187,Repeated estate record; fuller row retained
+ENCS8,189,Cs8 Non-Estate,4543,0,yes,189,Only supplied row
+EA013,190,Bonneville/Deauville Esta,27686,1,no,193,Repeated estate record; fuller row retained
+EA013,191,Bonneville/Deauville Esta,27686,0,no,193,Repeated estate record; fuller row retained
+EA013,193,Bonneville/Deauville Esta,27686,5,yes,193,Most complete supplied row; never sum repeated costs
+EB004,192,Ascot Court Estate,6274,3,yes,192,Only supplied row
+EA039,194,Dumbarton Court Estate,52299,5,yes,194,Only supplied row
+EA114,195,Thornton Gardens Estate,26734,0,no,204,Repeated estate record; fuller row retained
+EA114,204,Thornton Gardens Estate,26734,5,yes,204,Most complete supplied row; never sum repeated costs
+EB048,196,Foster Court Flats,1870,2,yes,196,Only supplied row
+EA004,197,Arlington Lodge Estate,34423,5,yes,197,Only supplied row
+EB069,198,Kingscroft Estate,3699,5,yes,198,Only supplied row
+EA041,199,Edmundsbury Court Estate,32054,6,yes,199,Only supplied row
+EA089,200,Poynders Gardens Estate,64738,5,yes,200,Only supplied row
+EA084,201,Oaklands Estate,94665,5,yes,201,Only supplied row
+EA100,202,Sinclair Estate,19028,4,yes,202,Only supplied row
+EA121,203,Weir Estate,46032,5,yes,203,Only supplied row
+EA108,205,St Matthews Estate,99192,6,yes,205,Only supplied row
+EA091,206,Renton Close Estate,13949,5,yes,206,Only supplied row
+EA030,207,Claremont Estate East,27607,5,yes,207,Only supplied row
+EA031,208,Claremont Estate West,27823,5,yes,208,Only supplied row
+EA016,209,Briant Estate,30695,5,yes,209,Only supplied row
+EA026,210,China Walk Estate,123318,5,yes,210,Only supplied row
+EA062,211,Kennings Estate,34786,5,yes,211,Only supplied row
+EA117,212,Vauxhall Gardens Estate,304866,5,yes,212,Most complete supplied row; never sum repeated costs
+EA117,256,Vauxhall Gardens Estate,304866,0,no,212,Repeated estate record; fuller row retained
+EA124,213,Whitgift Estate,19528,5,yes,213,Only supplied row
+EA009,214,Black Prince Road Estate,21848,4,yes,214,Only supplied row
+EB014,215,Broadgates Court Estate,4235,3,yes,215,Only supplied row
+EB046,216,Fitzalan Street Estate,3528,3,yes,216,Only supplied row
+EB116,217,Walnut Tree Walk Estate,6400,5,yes,217,Only supplied row
+EB039,218,Crewdson Road Estate,3972,3,yes,218,Only supplied row
+ENCS1,219,Cs1 Non-Estate,9221,0,yes,219,Only supplied row
+EB093,220,Rita Road Estate,2270,2,yes,220,Most complete supplied row; never sum repeated costs
+EB093,221,Rita Road Estate,2270,0,no,220,Repeated estate record; fuller row retained
+EB103,222,South Island Place Estate,4384,2,yes,222,Only supplied row
+EA019SV,223,Caldwell Gardens Estate Sv,42637,4,yes,223,Only supplied row
+EA130,224,Wyvil Estate,70849,5,yes,224,Only supplied row
+EA035,225,Cotton Gardens Estate,72733,5,yes,225,Only supplied row
+EB070,226,Knights Walk Estate,8968,3,yes,226,Only supplied row
+EA066,227,Lambeth Towers Estate,8492,4,yes,227,Only supplied row
+EA087,228,Penwith Manor Estate,61580,5,yes,228,Only supplied row
+EA076,229,Mawbey Brough Estate,89942,5,yes,229,Only supplied row
+EB055,230,Greenham Close Estate,12734,4,yes,230,Only supplied row
+EB059,231,Harleyford Court Estate,6465,5,yes,231,Only supplied row
+ENNL4,232,Nl4 Non-Estate,17326,0,yes,232,Only supplied row
+ENNL2,233,Nl2 Non-Estate,45773,0,yes,233,Only supplied row
+ENNL1,234,Nl1 Non-Estate,34518,0,yes,234,Only supplied row
+ENNL5,235,Nl5 Non-Estate,1529,0,yes,235,Only supplied row
+EA111,236,Tanswell Estate,81033,5,yes,236,Only supplied row
+EB049,237,Frazier Street Estate,6658,3,yes,237,Only supplied row
+EA102,238,South Lambeth Estate,53118,5,yes,238,Most complete supplied row; never sum repeated costs
+EA102,257,South Lambeth Estate,53118,0,no,238,Repeated estate record; fuller row retained
+EA128,239,Windmill House Estate,9316,4,yes,239,Only supplied row
+EA043,240,Ethelred Towers Estate,76586,3,yes,240,Only supplied row
+EA118,241,Victoria Estate,15877,2,yes,241,Only supplied row
+EB033,242,Climsland House Estate,4616,2,yes,242,Only supplied row
+EB099,243,Saltoun Road Flats,3746,4,yes,243,Only supplied row
+EB023,245,Charles Barry Estate,16282,5,yes,245,Only supplied row
+EA127,246,Wiltshire Road Estate,9064,4,yes,246,Most complete supplied row; never sum repeated costs
+EA127,247,Wiltshire Road Estate,9064,1,no,246,Repeated estate record; fuller row retained
+ENSLB,249,South Lambeth Non Estate - Hfl,72549,0,yes,249,Only supplied row

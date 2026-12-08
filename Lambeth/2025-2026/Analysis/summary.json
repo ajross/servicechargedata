@@ -1,0 +1,26 @@
+{
+  "blocks": 2159,
+  "estates": 191,
+  "source_estates": 223,
+  "duplicated_estate_codes": 24,
+  "source_extra_estate_rows": 33,
+  "new_lookup_blocks": 7,
+  "lookup_blocks": 3107,
+  "block_rv_changes": 4,
+  "estate_rv_changes": 4,
+  "missing_estate_source_blocks": 34,
+  "added_since_2024": 68,
+  "absent_since_2024": 16,
+  "ex01_blocks": 798,
+  "source_estates_without_block": [
+    "EB055",
+    "EB056",
+    "EB067",
+    "EB070",
+    "EB076"
+  ],
+  "source_hashes": {
+    "Original Data/25 26 Boroughwide Block Costs.csv": "6fecd11d855344bfe78f7c0c64e3b68777a0b520c65762155947b3759c1a8230",
+    "Original Data/25 26 Boroughwide Estate Costs.csv": "f89a10858290846a680b0166af28861b74ad77419565287cea142cc70dfba721"
+  }
+}
