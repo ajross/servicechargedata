@@ -15,8 +15,6 @@ There are some anomalies with the charge values such as negative values, however
 - [2024–2025 FOI request](https://www.whatdotheyknow.com/request/actual_service_charge_costs_for_10).
 - [2025–2026 FOI request](https://www.whatdotheyknow.com/request/actual_service_charge_costs_for_12).
 
-The 2025–2026 annual file contains 2,159 blocks. Its year README links to the source-row decisions and comparisons with earlier years.
-
 The year-specific READMEs describe the source and processing for each period. Original files, where retained, are stored under each year's `Original Data` directory.
 
 ## Annual service-charge files
