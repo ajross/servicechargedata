@@ -12,7 +12,7 @@ For each borough/year I have attempted to restructure the data into a more consi
 
 | Borough | Years with annual CSV data | Coverage |
 |---|---|---|
-| [Lambeth](Lambeth/README.md) | 2015–2016 to 2024–2025 | Limited historical records through 2021–2022; much broader coverage from 2022–2023. Includes block and estate charges and rateable values. |
+| [Lambeth](Lambeth/README.md) | 2015–2016 to 2025–2026 | Limited historical records through 2021–2022; much broader coverage from 2022–2023. Includes block and estate charges and rateable values. |
 | [Lewisham](Lewisham/README.md) | 2022–2023 | Service costs and property counts for charging groups, including groups that overlap or cover an entire estate. |
 | [Southwark](Southwark/README.md) | 2022–2023 | Block and estate charges, with bedroom-based weightings. |
 | [Tower Hamlets](Tower%20Hamlets/README.md) | 2022–2023 and 2023–2024 | Block and mapsite charges, gross rateable values and other apportionment information where supplied. Mapsites are communal charging areas used for estate services. |

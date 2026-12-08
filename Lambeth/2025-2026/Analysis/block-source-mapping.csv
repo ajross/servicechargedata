@@ -1,0 +1,2160 @@
+﻿Block_ID,Block_Source_Record,Source_Block_Name,Source_Estate_Code,Output_Estate_ID,Estate_Source_Record,Decision
+BD000001,2,Clarke House 4-6,EB030,EB030,2,Council code match
+BD000002,3,Clarke House 7-15,EB030,EB030,2,Council code match
+BD000003,4,Clarke House 16-21,EB030,EB030,2,Council code match
+BD003635,5,Kingsley House 1-16,EA047,EA047,3,Council code match
+BD000004,6,Wood House,EA047,EA047,3,Council code match
+BD000007,7,Clapham Park Road 41-51,EA082,EA082,4,Council code match
+BD000008,8,Nelsons Row 1-31 Odd 10,EA082,EA082,4,Council code match
+BD000009,9,Nelsons Row 33-47 (Odd),EA082,EA082,4,Council code match
+BD000011,10,Nelsons Row 49-63,EA082,EA082,4,Council code match
+BD000012,11,Nelsons Row 65-79,EA082,EA082,4,Council code match
+BD000013,12,Nelsons Row 81-95,EA082,EA082,4,Council code match
+BD000014,13,Nelson S Row 97-111,EA082,EA082,4,Council code match
+BD003637,14,Nelsons Row 113-127,EA082,EA082,4,Council code match
+BD000015,15,Nelsons Row 30-44 Even,EA082,EA082,4,Council code match
+BD000016,16,Nelsons Row 46-60,EA082,EA082,4,Council code match
+BD000017,17,Nelsons Row 70-84 Evens,EA082,EA082,4,Council code match
+BD000018,18,Triangle Place 1-23 Cons,EA082,EA082,4,Council code match
+BD000019,19,Triangle Place 24-55,EA082,EA082,4,Council code match
+BD000020,20,Whites Square 1-32 Cons,EA082,EA082,4,Council code match
+BD000021,21,Jeffreys Road 61-65,ENCS4A,EX01,,Existing street-property mapping; estate costs zero
+BD000022,22,Darlington House 1-35,EA052,EA052,5,Council code match
+BD000023,23,Hunter House 1-35,EA052,EA052,5,Council code match
+BD000024,24,Charman House 1-30,EA052,EA052,5,Council code match
+BD000025,25,Lockyer House 1-12a & 14 -24,EA052,EA052,5,Council code match
+BD000026,26,Evans House 1-17,EA052,EA052,5,Council code match
+BD000027,27,Johnson House 1-17,EA052,EA052,5,Council code match
+BD000028,28,Webb House 1-56,EA052,EA052,5,Council code match
+BD000029,29,Guildford Court 1-9,EA105,EA105,6,Council code match
+BD000030,30,Tradescant Road 40-56 Eve,EB113,EB113,7,Council code match
+BD000031,31,Walberswick Street 5-11,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000032,32,Cubitt Terrace 7-17,EA027,EA027,8,Council code match
+BD000033,33,Cubitt Terrace 19-29,EA027,EA027,8,Council code match
+BD000034,34,Cubitt Terrace 28-38,EA027,EA027,8,Council code match
+BD000036,35,Stonhouse Street 107-129,EA027,EA027,8,Council code match
+BD000037,36,Stonhouse Street 167-177,EA027,EA027,8,Council code match
+BD000038,37,Clapham Manor Street 108-118 Even,EA027,EA027,8,Council code match
+BD000039,38,Clapham Manor Street 120 A-D 122 A-D,EA027,EA027,8,Council code match
+BD000042,39,Cresset Street 25-36,EA027,EA027,8,Council code match
+BD000043,40,Callingham House 1-36,EA029,EA029,9,Council code match
+BD000044,41,Greener House 1-36,EA029,EA029,9,Council code match
+BD000045,42,Hugh Morgan House 1-10,EA029,EA029,9,Council code match
+BD000046,43,Roy Ridley House 1-16,EA029,EA029,9,Council code match
+BD000047,44,Russell Pickering House 1-24,EA029,EA029,9,Council code match
+BD000048,45,Stringer Lodge 1-8,EA029,EA029,9,Council code match
+BD000049,46,Towns House 1-24,EA029,EA029,9,Council code match
+BD000050,47,Zaire Court 1-6,EB121,EB121,10,Council code match
+BD000051,48,Clapham Manor Court 7-13 & 14 Flats A-F,EA027,EA027,8,Council code match
+BD000052,49,Candide Lodge 1-4,EB018,EB018,11,Council code match
+BD000053,50,Chelsham House 1-12,EB026,EB026,12,Council code match
+BD000054,51,Bentley Court,EB009,EB009,13,Council code match
+BD000055,52,Orlando Court 43-53,EB088,EB088,14,Council code match
+BD000056,53,Rashleigh Court Flats A-P,EA051,EA051,15,Council code match
+BD000057,54,Lambourn Court 23-33 Odd,EB072,EB072,16,Council code match
+BD000058,55,William Bonney Estate 1-24,EA126,EA126,17,Council code match
+BD000059,56,William Bonney Estate 25-45,EA126,EA126,17,Council code match
+BD000060,57,William Bonney Estate 46-69,EA126,EA126,17,Council code match
+BD000061,58,William Bonney Estate 70-108,EA126,EA126,17,Council code match
+BD000062,59,William Bonney Estate 109-124,EA126,EA126,17,Council code match
+BD000063,60,William Bonney Estate 125-164,EA126,EA126,17,Council code match
+BD000064,61,William Bonney Estate 165-184,EA126,EA126,17,Council code match
+BD000067,62,Gaskell Street 70-80,EA047,EA047,3,Council code match
+BD000068,63,Belmont Close 6-19 Cons,EA027,EA027,8,Council code match
+BD003468,64,Belmont Close 21-24,EA027,EA027,8,Council code match
+BD000070,65,Cubitt Terrace 48-68,EA027,EA027,8,Council code match
+BD000071,66,Hickmore Walk 25-35 Odd,EA027,EA027,8,Council code match
+BD000074,67,Cubitt Terrace 72-84 Even,EA027,EA027,8,Council code match
+BD000077,68,Cubitt Terrace 96-106,EA027,EA027,8,Council code match
+BD000078,69,Cubitt Terrace 108-110,EA027,EA027,8,Council code match
+BD000081,70,Stonhouse Street 131-133,EA027,EA027,8,Council code match
+BD000083,71,Stonhouse Street 161 & 163,EA027,EA027,8,Council code match
+BD000088,72,Hickmore Walk 13 & 13a,EA027,EA027,8,Council code match
+BD000089,73,Knowles Walk 1-4,EA027,EA027,8,Council code match
+BD000090,74,Knowles Walk 9-12,EA027,EA027,8,Council code match
+BD000091,75,Knowles Walk 17-20,EA027,EA027,8,Council code match
+BD000102,76,Heath Road 147-149,EA051,EA051,15,Council code match
+BD000105,77,Heath Road 171-173,EA051,EA051,15,Council code match
+BD000106,78,Heath Road 175-183 Odd,EA051,EA051,15,Council code match
+BD003667,79,"Flat 1-6, 306 South Lambeth Road",ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000108,80,Gaskell Street 5-7,EA047,EA047,3,Council code match
+BD000109,81,Gaskell Street 9&11,EA047,EA047,3,Council code match
+BD000112,82,Thorne Road 17-36,EB112,EB112,18,Council code match
+BD003906,83,Gaskell Street - Flat 55 & 57,EA047,EA047,3,Council code match
+BD000118,84,Gaskell Street 59-65,EA047,EA047,3,Council code match
+BD000122,85,Gaskell Street 117-119!137-139,EA047,EA047,3,Council code match
+BD000123,86,Gaskell Street 125-131,EA047,EA047,3,Council code match
+BD000124,87,Heath Road 70-74,EA051,EA051,15,Council code match
+BD000125,88,Heath Road 80-82,EA051,EA051,15,Council code match
+BD000126,89,Heath Road 86-88,EA051,EA051,15,Council code match
+BD000127,90,Heath Road 90-92,EA051,EA051,15,Council code match
+BD003617,91,Heath Road 98-100,EA051,EA051,15,Council code match
+BD000128,92,Jeffreys Road 67-85,EA047,EA047,3,Council code match
+BD003509,93,Moresby Walk 17-18,EA051,EA051,15,Council code match
+BD003868,94,Heath Road 50 & 52,EA051,EA051,15,Council code match
+BD003566,95,Charlotte Row 1 & 2 & 33 North Street,EB025,EB025,19,Council code match
+BD000140,96,Charlotte Row 3 & 5,EB025,EB025,19,Council code match
+BD000141,97,Charlotte Row 7-14 Cons,EB025,EB025,19,Council code match
+BD003460,98,Charlotte Row 11 & 13,EB025,EB025,19,Council code match
+BD000142,99,North Street 35-41,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000143,100,Bobbin Close 1-15,EB011,EB011,21,Council code match
+BD000148,101,Bev Callender Close 8 & 9,EA051,EA051,15,Council code match
+BD000149,102,Daley Thompson Way 1-3,EA051,EA051,15,Council code match
+BD000152,103,Heath Road 2,EA051,EA051,15,Council code match
+BD000154,104,Heath Road 10,EA051,EA051,15,Council code match
+BD000162,105,Keith Connor Close 7 & 9,EA051,EA051,15,Council code match
+BD000163,106,Keith Connor Close 10-14,EA051,EA051,15,Council code match
+BD000164,107,Keith Connor Close 9 & 11,EA051,EA051,15,Council code match
+BD003481,108,Newby Street 20-22,EA051,EA051,15,Council code match
+BD000170,109,Phil Brown Place 3-4,EA051,EA051,15,Council code match
+BD003687,110,"Phil Brown Place (9,10)",EA051,EA051,15,Council code match
+BD000173,111,Phil Brown Place 18-19,EA051,EA051,15,Council code match
+BD000174,112,Robertson Street 50-60,EA051,EA051,15,Council code match
+BD000175,113,Robertson Street 62-64,EA051,EA051,15,Council code match
+BD000177,114,Silverthorne Road 9-11,EA051,EA051,15,Council code match
+BD000178,115,Tessa Sanderson Place 3-4,EA051,EA051,15,Council code match
+BD000179,116,Tessa Sanderson Place 7-8,EA051,EA051,15,Council code match
+BD000180,117,Tessa Sanderson Place 9-10,EA051,EA051,15,Council code match
+BD003683,118,"Tessa Sanderson Place (15,16)",EA051,EA051,15,Council code match
+BD000185,119,Tradescant Road 8-16,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000186,120,Tradescant Road 55 Flats 1&2,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000187,121,Clapham Road 353,ENCS4A,EX01,,Existing street-property mapping; estate costs zero
+BD000191,122,Clapham Road 357,ENCS4A,EX01,,Existing street-property mapping; estate costs zero
+BD000193,123,Littlebury Road 66-68,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000195,124,Larkhall Rise 101,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD003551,125,Littlebury Road 46-48,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000197,126,Clapham Manor Street 124-126,EA027,EA027,8,Council code match
+BD000198,127,Landor Road 121,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000010,128,Grafton Square 43,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000199,129,Crimsworth Road 57,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000200,130,Littlebury Road 10-12,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000201,131,Littlebury Road 18-20,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000202,132,Littlebury Road 53-55,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD003718,133,Tasman Road 48,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000203,134,Emily Mansions 1-12,EB044,EB044,25,Council code match
+BD000204,135,Littlebury Road 58-60,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000205,136,Hubert Grove 63 A + B,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000206,137,Hubert Grove 58 A + B,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD003793,138,Crimsworth Road 49 & 49a,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000207,139,Clapham Road 333,ENCS4A,EX01,,Existing street-property mapping; estate costs zero
+BD000208,140,Clapham Manor Street 49 Flats 1&2,EA027,EA027,8,Council code match
+BD000210,141,Clapham Manor Street 101 Flats 1&2,EA027,EA027,8,Council code match
+BD000211,142,Clapham Manor Street 72 Flats 1&2,EA027,EA027,8,Council code match
+BD000212,143,Clapham Manor Street 74 Flats 1&2,EA027,EA027,8,Council code match
+BD000213,144,Littlebury Road 9-11,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000214,145,Victoria Rise 207 Flats 1-3,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000215,146,Orlando Road 18 Flats 1-4,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000216,147,Braybourne Avenue 1,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000217,148,Chelsham Road 7 Flats 1&2,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000219,149,Union Road 39,ENCS4A,EX01,,Existing street-property mapping; estate costs zero
+BD000220,150,South Lambeth Road 217,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000221,151,Victoria Rise 140,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000222,152,Gauden Road 2,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000223,153,Gauden Road 8 Flats 1-3,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000224,154,Victoria Rise 116,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000226,155,Gauden Road 112,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000227,156," Gauden Road 4, Flats 1,2&3",ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000228,157,Gauden Road 6 Flats 1 2 & 3,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000229,158,Victoria Rise 211a 211b 211 Flat 2-12,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000231,159,Sibella Road 17-19,ENCS4A,EX01,,Existing street-property mapping; estate costs zero
+BD000232,160,Aldebert Terrace 16 Flats 1-3,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD003749,161,Landor Road 13-15,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000234,162," Tradescant Road, 41, Flats 1-3",ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000250,163,Landor Road 19-29,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000235,164,Sibella Road 23,ENCS4A,EX01,,Existing street-property mapping; estate costs zero
+BD000236,165,Sibella Road 25 Flat A-C,ENCS4A,EX01,,Existing street-property mapping; estate costs zero
+BD000237,166,Tradescant Road 43 Flat 1 2&3,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD003409,167,Bromells Road 19,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000238,168,Iveley Road 57,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000239,169,Iveley Road 9-23,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000240,170,Old Town 20-26,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000242,171,Albert Square 2 Flats 1-4,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000243,172,Jeffreys Road 49a B & C,ENCS4A,EX01,,Existing street-property mapping; estate costs zero
+BD000244,173,Jeffreys Road 51,ENCS4A,EX01,,Existing street-property mapping; estate costs zero
+BD000245,174,Wandsworth Road 553!557,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000247,175,Lansdowne Gardens 7b Flat 1 & 2,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000248,176,Wandsworth Road 663,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000249,177,Guildford Road 16 Flats A&B,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000251,178,Guildford Road 28 Flats 1 2&3,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000252,179,Guildford Road 24 Flats 1 2&3,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000253,180,Guildford Road 26 Flats 1 2&3,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000254,181,Guildford Road 26a Flats 1&2,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000255,182,Carlton Mansion 1-11 Cons.,EB019,EB019,27,Council code match
+BD000256,183,Rusper Court 1-70,EA096,EA096,28,Council code match
+BD003600,184,Hubert Grove 61 A + B,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD000258,185,Rectory Court 49,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000259,186,Littlebury Road 49-51,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000261,187,Goston Gate 1-8,EA079,EA079,29,Council code match
+BD000262,188,Hampson Way 1-263 Odd,EA079,EA079,29,Council code match
+BD000263,189,Hampson Way 2-48 Even,EA079,EA079,29,Council code match
+BD000264,190,Dovet Court 1-97,EA079,EA079,29,Council code match
+BD000265,191,Portland Grove 8-38 Even,EA079,EA079,29,Council code match
+BD000266,192,Portland Grove 74-108,EA079,EA079,29,Council code match
+BD000267,193,Portland Grove 110-180 Even,EA079,EA079,29,Council code match
+BD000268,194,Rundell Tower 1-82,EA079,EA079,29,Council code match
+BD000269,195,Selway House 2-36,EA105,EA105,6,Council code match
+BD000270,196,Stambourne House 1-20,EA105,EA105,6,Council code match
+BD000271,197,Teversham Lane 1-95,EA105,EA105,6,Council code match
+BD000272,198,Guildford Road 1-47 Odd,EA105,EA105,6,Council code match
+BD000273,199,Guildford Road 51-105 Odd,EA105,EA105,6,Council code match
+BD000274,200,Lansdowne Way 40-70,EA105,EA105,6,Council code match
+BD000275,201,Thorne Road 56-78 Even,EA105,EA105,6,Council code match
+BD000276,202,Thorne Road 80-102,EA105,EA105,6,Council code match
+BD000277,203,Mentone Court 1-20,EA105,EA105,6,Council code match
+BD000278,204,Kelvedon House 1-82,EA105,EA105,6,Council code match
+BD000279,205,South Lambeth Road Flats 274 1-10,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000280,206,Brocket House 1-66,EA104,EA104,30,Council code match
+BD000281,207,Chessington House 1-44,EA104,EA104,30,Council code match
+BD000282,208,Clive House 1-32,EA104,EA104,30,Council code match
+BD000283,209,Colchester House 1-20,EA104,EA104,30,Council code match
+BD000284,210,Farnley House 1-48,EA104,EA104,30,Council code match
+BD000285,211,Hardwick House 1-18,EA104,EA104,30,Council code match
+BD000286,212,Netherby House 1-24,EA104,EA104,30,Council code match
+BD000287,213,Newton House 1-24,EA104,EA104,30,Council code match
+BD000288,214,Oakwell House 1-26,EA104,EA104,30,Council code match
+BD000289,215,Rushbrook House 1-22,EA104,EA104,30,Council code match
+BD000290,216,Rushton House 1-102,EA104,EA104,30,Council code match
+BD000291,217,Rydal House 1-12,EA104,EA104,30,Council code match
+BD000292,218,Donnington House 1-24,EA104,EA104,30,Council code match
+BD000293,219,Croxteth House 1-48,EA104,EA104,30,Council code match
+BD000294,220,Knebworth House 1-40,EA104,EA104,30,Council code match
+BD000295,221,Kneller House 1-32,EA104,EA104,30,Council code match
+BD000296,222,Lostock House 1-24,EA104,EA104,30,Council code match
+BD000297,223,Aston House 1-56,EA104,EA104,30,Council code match
+BD000298,224,Bilton House 1-31,EA104,EA104,30,Council code match
+BD000299,225,Winslow House 1-6,EA104,EA104,30,Council code match
+BD000300,226,Stanmore House 1-38,EA104,EA104,30,Council code match
+BD000301,227,Bradfield House 1-37,EA104,EA104,30,Council code match
+BD000302,228,Dalemain House 1-16,EA104,EA104,30,Council code match
+BD000303,229,Esher House 1-12,EA104,EA104,30,Council code match
+BD000304,230,Fallodan House 1-24,EA104,EA104,30,Council code match
+BD000305,231,Dartington House 1-44,EA104,EA104,30,Council code match
+BD000306,232,Goldsborough House 1-27,EA104,EA104,30,Council code match
+BD000307,233,Hindlip House 1-40,EA104,EA104,30,Council code match
+BD000308,234,Fraser House 1-18,EA068,EA068,31,Council code match
+BD000309,235,Wilson House 1-22,EA068,EA068,31,Council code match
+BD000310,236,Effingham House 1-18,EA068,EA068,31,Council code match
+BD000311,237,Mordaunt House 1-18,EA068,EA068,31,Council code match
+BD000312,238,Stanley House 1-18,EA068,EA068,31,Council code match
+BD000313,239,Grant House 1 - 18,EA068,EA068,31,Council code match
+BD000314,240,Alderley House 1-18,EA068,EA068,31,Council code match
+BD000315,241,Sharp House,EA125,EA125,32,Council code match
+BD000316,242,Shore House,EA125,EA125,32,Council code match
+BD000317,243,Surcot House 1-12,EB114,EB114,33,Council code match
+BD000318,244,Haltone House 1-12,EB114,EB114,33,Council code match
+BD000321,245,Allington Court 1-18 Cons,EA123,EA123,34,Council code match
+BD000322,246,Fovant Court 1 - 18,EA123,EA123,34,Council code match
+BD000323,247,Amesbury Tower 1-80,EA123,EA123,34,Council code match
+BD000324,248,Durrington Tower 1-80,EA123,EA123,34,Council code match
+BD000345,249,Raleigh House 1-17,EA068,EA068,31,Council code match
+BD000346,250,Naylor House 1-22,EA068,EA068,31,Council code match
+BD000347,251,Harcourt House 1 - 22,EA068,EA068,31,Council code match
+BD000348,252,Seymour House 1-18,EA068,EA068,31,Council code match
+BD000349,253,Metcalfe House 1-18,EA068,EA068,31,Council code match
+BD000350,254,Spencer House 1-18,EA068,EA068,31,Council code match
+BD000351,255,Shipley House 1-22,EA068,EA068,31,Council code match
+BD000352,256,Lydwell House  1-18,EA068,EA068,31,Council code match
+BD000353,257,Lucas House 1-22,EA068,EA068,31,Council code match
+BD000354,258,Macaulay Square 1-25 Cons,EA074,EA074,35,Council code match
+BD000355,259,Macaulay Square 26-45,EA074,EA074,35,Council code match
+BD000356,260,Macaulay Square 46-65 Cons,EA074,EA074,35,Council code match
+BD000357,261,Macaulay Square 66-85 Cons,EA074,EA074,35,Council code match
+BD000358,262,Macaulay Road 82-100 Even,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD000359,263,Gauden Road 42-72,EA048,EA048,36,Council code match
+BD000360,264,Gauden Road 74-92,EA048,EA048,36,Council code match
+BD000361,265,Romayne House 1-24,EA048,EA048,36,Council code match
+BD003650,266,Dennis Way 1-8,EA048,EA048,36,Council code match
+BD000362,267,Lynde House 1-26,EA048,EA048,36,Council code match
+BD000364,268,Fenwick Place 1-55 Odd,EA044,EA044,37,Council code match
+BD000365,269,Fenwick Place 57-79 Odd,EA044,EA044,37,Council code match
+BD000366,270,Fenwick Place 81-101 Odd Excl 89,EA044,EA044,37,Council code match
+BD000367,271,Fenwick Place 89 103-147,EA044,EA044,37,Council code match
+BD000368,272,Cottage Grove 22-44 Even,EA044,EA044,37,Council code match
+BD000370,273,Cottage Grove 21-31 35-51 Odd 175 201,EA044,EA044,37,Council code match
+BD000371,274,Cottage Grove 33 53-113 O,EA044,EA044,37,Council code match
+BD000372,275,Cottage Grove 115-149,EA044,EA044,37,Council code match
+BD000373,276,Cottage Grove 151-173 177-199 Odd,EA044,EA044,37,Council code match
+BD000374,277,Willington Road 26-124 Ev,EA044,EA044,37,Council code match
+BD000375,278,Holcombe House 1-44,EA044,EA044,37,Council code match
+BD000376,279,Lopez House 1-42,EA044,EA044,37,Council code match
+BD000377,280,Willett House 1-20,EA044,EA044,37,Council code match
+BD000378,281,Ormerod House 1-37,EA044,EA044,37,Council code match
+BD003736,282,Aldebert Terrace (47),ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000419,283,Thorparch Road 64-70,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD003441,284,Goldsbrough Road 15 Flats A&B,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000426,285,Goldsborough Road 19 & 19a,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD000427,286,"Victoria Rise 120, Flats A-H",ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD000428,287,Lilford Road 108-118,EB075,EB075,38,Council code match
+BD000434,288,Lilford House 1-70,EA070,EA070,39,Council code match
+BD000435,289,Brigstock House 1-75,EA070,EA070,39,Council code match
+BD000460,290,Chilham Court 1-10,EA020,EA020,40,Council code match
+BD000461,291,Chartham Court 1-59,EA020,EA020,40,Council code match
+BD000462,292,Burgate Court 1-12,EA020,EA020,40,Council code match
+BD000463,293,Broadoak Court 1-36,EA020,EA020,40,Council code match
+BD000464,294,Westgate Court 1-40,EA020,EA020,40,Council code match
+BD000465,295,Wincheap Court 1-8,EA020,EA020,40,Council code match
+BD000466,296,Northgate Court 1-36,EA020,EA020,40,Council code match
+BD000467,297,Paulet Road 53-59,EA086,EA086,41,Council code match
+BD000468,298,Myatt House 1-6,ENNL7,ENNL7,42,Council code match
+BD000469,299,Gordon Grove 1-3,EB053,EB053,43,Council code match
+BD000474,300,Southwell Road 1-7,EB106,EB106,44,Council code match
+BD000475,301,Herne Hill Road 26,EB062,EB062,45,Council code match
+BD003858,302,Rollscourt Avenue (8 & 8a),EB094,EB094,46,Council code match
+BD000476,303,Rollscourt Avenue 12-14,EB094,EB094,46,Council code match
+BD000511,304,Talleyrand House 5-18,EA070,EA070,39,Council code match
+BD000512,305,Winterslow House 1-36,EA070,EA070,39,Council code match
+BD000513,306,Bathgate House 1-20,EA072,EA072,47,Council code match
+BD000514,307,Dalkeith House 1-25,EA072,EA072,47,Council code match
+BD000515,308,Silverburn House 1-41,EA072,EA072,47,Council code match
+BD003542,309,Tindall Street 29-41,ENPA1,EX01,48,Existing street-property mapping; estate costs zero
+BD000519,310,Elliot Road 55-70,EB043,EB043,49,Council code match
+BD000520,311,Calidore Close 1-52,EB017,EB017,50,Council code match
+BD000522,312,Chaucer Road 72-78,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000523,313,Mayall Road 120 122-126,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD003914,314,Rattray Road 73-75,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000525,315,Rattray Road 73-79,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000526,316,Spenser Road 57-63,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000527,317,Witchwood House 1-39,EA020,EA020,40,Council code match
+BD000533,318,Somerleyton Road 1-5 Odds,EA103,EA103,53,Council code match
+BD000537,319,Halsmere Road 25 & 26,ENPA1,EX01,48,Existing street-property mapping; estate costs zero
+BD000539,320,Halsmere Road 42-45,ENPA1,EX01,48,Existing street-property mapping; estate costs zero
+BD000541,321," St James Crescent 165, 165a & 165b",EA002,EA002,55,Council code match
+BD000553,322,Paulet Road 2-40 Even,EA086,EA086,41,Council code match
+BD000554,323,Paulet Road 42-76,EA086,EA086,41,Council code match
+BD000555,324,Paulet Road 78-116,EA086,EA086,41,Council code match
+BD000556,325,Paulet Road 118-160,EA086,EA086,41,Council code match
+BD000557,326,Paulet Road 162-200,EA086,EA086,41,Council code match
+BD000581,327,Evesham Walk 1-6!88-93,EA081,EA081,56,Council code match
+BD000582,328,Evesham Walk 7-87 Cons,EA081,EA081,56,Council code match
+BD000583,329,Urlwin Walk 1-77,EA081,EA081,56,Council code match
+BD000655,330,Southwyck House 100-377 Cons,EA103,EA103,53,Council code match
+BD000656,331,Railton Road 9 Flats 1-4,EA090,EA090,57,Council code match
+BD000661,332,Marcus Garvey Way 33 Flats 1-6,EA090,EA090,57,Council code match
+BD003820,333,"Marcus Garvey Way 35, Flats 1-6",EA090,EA090,57,Council code match
+BD000663,334,Bob Marley Way 14 Flats 1-6,EA090,EA090,57,Council code match
+BD000670,335,Cancell Rd 47-51 Odd,ENPA1,EX01,48,Existing street-property mapping; estate costs zero
+BD000671,336,Bodley Manor Way 1-23 Odd (Except 21),EA037,EA037,59,Council code match
+BD004049,337,BODLEY MANOR WAY (17-23),EA037,EA037,59,Council code match
+BD000673,338,Bodley Manor Way 25-51,EA037,EA037,59,Council code match
+BD000674,339,Crosby Walk 2-14 Even,EA037,EA037,59,Council code match
+BD000675,340,Crosby Walk 1-39 Odd,EA037,EA037,59,Council code match
+BD000682,341,Hardel Walk 2-46 64-114 E,EA037,EA037,59,Council code match
+BD000683,342,Hardel Walk 1-13,EA037,EA037,59,Council code match
+BD000684,343,Hardel Walk 15-27,EA037,EA037,59,Council code match
+BD000685,344,Hardel Walk 29-37 Odd,EA037,EA037,59,Council code match
+BD000687,345,Hardel Walk 41-47 Odd,EA037,EA037,59,Council code match
+BD000689,346,Hardel Walk 49-55 & 116-122,EA037,EA037,59,Council code match
+BD000690,347,Longford Walk 1-35 Odd,EA037,EA037,59,Council code match
+BD003645,348,Papworth Way 1-12,EA037,EA037,59,Council code match
+BD000693,349,Scarlette Manor Way 1-31 Odd,EA037,EA037,59,Council code match
+BD000694,350,Upgrove Manor Way 1-39 (Odd),EA037,EA037,59,Council code match
+BD000696,351,Herne Hill House 1-72,EA059,EA059,60,Council code match
+BD000697,352,Park View House 1-72,EA059,EA059,60,Council code match
+BD000698,353,Virginia Walk 2&4,EB115,EB115,61,Council code match
+BD000699,354,Virginia Walk 3&6,EB115,EB115,61,Council code match
+BD000700,355,Virginia Walk 7&9,EB115,EB115,61,Council code match
+BD000701,356,Virginia Walk 15&17,EB115,EB115,61,Council code match
+BD000702,357,Virginia Walk 15&16,EB115,EB115,61,Council code match
+BD000704,358,Cherry Laurel Walk 3&4,EB027,EB027,62,Council code match
+BD000705,359,Cherry Laurel Walk 5&9,EB027,EB027,62,Council code match
+BD000706,360,Cherry Laurel Walk 2 6 7 8 10 14 15 16,EB027,EB027,62,Council code match
+BD000707,361,Cherry Laurel Walk 15&16,EB027,EB027,62,Council code match
+BD000708,362,Cherry Laurel Walk13&17,EB027,EB027,62,Council code match
+BD000703,363,Patmos Road 17-27,ENPA1,EX01,48,Existing street-property mapping; estate costs zero
+BD000709,364,Patmos Road 47-57,ENPA1,EX01,48,Existing street-property mapping; estate costs zero
+BD000710,365,Myatt Road 2-12,ENPA1,EX01,48,Existing street-property mapping; estate costs zero
+BD003636,366,Myatt Road 31-45,ENPA1,EX01,48,Existing street-property mapping; estate costs zero
+BD000720,367,Mandela Street 28-30,EA056SV,EA056,58,Approved estate code alias
+BD000735,368,Oborne Close 1-2,EB087,EB087,63,Council code match
+BD000736,369,Oborne Close 3 & 4,EB087,EB087,63,Council code match
+BD000737,370,Oborne Close 5-10,EB087,EB087,63,Council code match
+BD000738,371,Milkwood Rd 321-327 & Oborne Close 21&22,EB087,EB087,63,Council code match
+BD000739,372,Oborne Close 23-28,EB087,EB087,63,Council code match
+BD000740,373,Milkwood Road 329-331,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000741,374,Milkwood Rd 333-337 & Oborne Close 13-18,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000742,375,Oborne Close 19-20,EB087,EB087,63,Council code match
+BD000751,376,Southwell Road 61,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD003767,377,Kenbury Mansions 1-6,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD003768,378,Kenbury Mansions 7-12,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000755,379,Kenbury Mansions 1-18,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000756,380,Arodene Road 100,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000757,381,Beechdale Road 9,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000758,382,Dulwich Road 53,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000759,383,Endymion Road 78,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000761,384,Fairmount Road 6,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000762,385,Fairmount Road 35,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000763,386,Fairmount Road 44,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000765,387,Helix Road 123,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000766,388,Milton Road 48 Flats 1&2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD003506,389,Ostade Road 4 Flats 1-3,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000767,390,"Ostade House 6 A,B & C",ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000769,391,78 Leander Road - Flat 1 & 2,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000770,392,Leander Road 112 Flats 1+2,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000771,393,Leander Road 164 Flats 1&2,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000772,394,Mackie Road 30,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD003436,395,Raleigh Gardens 11,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000773,396,Eastlake Road 25 Flat 1 & 2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000774,397,Eastlake Road 27 1 & 2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD003554,398,Eastlake Road 33 Flat 1 & 2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000776,399,Eastlake Road 37 Flat 1 & 2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000777,400,Eastlake Road 41 Flat 1 & 2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000778,401,Eastlake Road 43 Flat 1 & 2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000779,402,Flaxman Road 66 A&B,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000780,403,Southwell Road 25 Flats 1&2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000781,404,Northway Road 10 1-2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000784,405,Herne Hill Road 88-90,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000785,406,Herne Hill Road 92-94,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000787,407,Herne Hill Road 100-102,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000788,408,Herne Hill Road 104-106,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000789,409,Herne Hill 110 & 112,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000790,410,Herne Hill Road 114-116,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000791,411,Herne Hill 126 & 128,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000792,412,Herne Hill Road 126-128,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000794,413,Deerdale Road 1 & 3,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000795,414,Deerdale Road 5 & 7,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000797,415,Deerdale Road 14 & 16,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000796,416,Deerdale Road 13&15,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000798,417,Deerdale Road 17 &19,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000799,418,Deerdale Road 18 & 20,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000800,419,Deerdale Road 21 & 23,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000801,420,Deerdale Road 26 & 28,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000802,421,Deerdale Road 30 & 32,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000803,422,Deerdale Road 38 & 40,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000804,423,Deerdale Road 42 & 44,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000805,424,Oakbank Grove 3-5,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000806,425,Oakbank Grove 6-8,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000807,426,Oakbank Grove 11-13,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000808,427,Oakbank Grove 14-16,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000809,428,Oakbank Grove 19-21,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000810,429,Oakbank Grove 18-20,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000812,430,Oakbank Grove 34-36,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD003705,431,Oakbank Grove 35-37,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000813,432,Oakbank Grove 43 & 45,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000814,433,Oakbank Grove 55-57,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000815,434,Templar Street 13 1&2,ENNL7,ENNL7,42,Council code match
+BD003485,435,Templar Street 15 1&2,ENNL7,ENNL7,42,Council code match
+BD000816,436,Gresham Road 39,ENBR2,ENBR2,65,Council code match
+BD000818,437,Lilford Road 7 A&B,ENNL7,ENNL7,42,Council code match
+BD000819,438,Lilford Road 9 A&B,ENNL7,ENNL7,42,Council code match
+BD000820,439,Lilford Road 11 A&B,ENNL7,ENNL7,42,Council code match
+BD000821,440,Lilford Road 13 A&B,ENNL7,ENNL7,42,Council code match
+BD000822,441,Akerman Road 12 1&2,ENNL7,ENNL7,42,Council code match
+BD000823,442,Akerman Road 10 1&2,ENNL7,ENNL7,42,Council code match
+BD000825,443,Lilford Road 23 A&B,ENNL7,ENNL7,42,Council code match
+BD000826,444,Lilford Road 3 A&B,ENNL7,ENNL7,42,Council code match
+BD000827,445,Lilford Road 5 A-B,ENNL7,ENNL7,42,Council code match
+BD003814,446,Loughborough Road 64-66,ENBR2,ENBR2,65,Council code match
+BD000829,447,Akerman Road 28 1&2,ENNL7,ENNL7,42,Council code match
+BD000831,448,Claribel Road 25 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD000832,449,Claribel Road 26 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD003684,450,Claribel Road 27,ENNL7,ENNL7,42,Council code match
+BD000833,451,Claribel Road 30 Flats 1 & 2,ENNL7,ENNL7,42,Council code match
+BD000834,452,Claribel Road 33 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD000835,453,Claribel Road 35 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD000836,454,Claribel Road 37 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD000837,455,Claribel Road 38 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD000838,456,Penford Street 18 Flats 1 2&3,ENNL7,ENNL7,42,Council code match
+BD000846,457,Vaughan Road 19 Flats 1 2&3,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD003730,458,Upstall Street 4,ENNL7,ENNL7,42,Council code match
+BD000847,459,Upstall Street 13,ENNL7,ENNL7,42,Council code match
+BD003576,460,Flaxman Road 77 1 & 2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000848,461,Coldharbour Lane 140 Flats 1&2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000850,462,Burton Road 109,ENNL7,ENNL7,42,Council code match
+BD003610,463,"Loughborough Road 1 Flats 1,2 &3",ENNL7,ENNL7,42,Council code match
+BD000851,464,Loughborough Road 3 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD000852,465,"5 Loughborough Road, Flat 1, 2 & 5a",ENNL7,ENNL7,42,Council code match
+BD000853,466,Loughborough Road 7,ENNL7,ENNL7,42,Council code match
+BD000854,467,Loughborough Road 13,ENNL7,ENNL7,42,Council code match
+BD000855,468,Loughborough Road 15,ENNL7,ENNL7,42,Council code match
+BD000856,469,Loughborough Road 19 Flats 1 & 2,ENNL7,ENNL7,42,Council code match
+BD000857,470,Luxor Street 16 Flat 1 & 2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000858,471,Loughborough Road 29,ENNL7,ENNL7,42,Council code match
+BD003599,472,Loughborough Road 35a Flat 1-4,ENNL7,ENNL7,42,Council code match
+BD000859,473,Loughborough Road 82-84,ENBR2,ENBR2,65,Council code match
+BD000866,474,Loughborough Road 33 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD000867,475,Brixton Road 341 A-K,ENBR2,ENBR2,65,Council code match
+BD000868,476,Brixton Road 345 A-J,ENBR2,ENBR2,65,Council code match
+BD000869,477,Brixton Road 349 Flats A-D,ENBR2,ENBR2,65,Council code match
+BD000870,478,Brixton Road 355 Flats A-D & 353a,ENBR2,ENBR2,65,Council code match
+BD000871,479,Rollscourt Avenue 16,EB094,EB094,46,Council code match
+BD000872,480,Flodden Road 22 Flat 1-4,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD000873,481,Flodden Road 24 Flat 1-3,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD000875,482,"Loughborough Road 53, Flats A&B Non-Blck",ENNL7,ENNL7,42,Council code match
+BD000877,483,Eastlake Road 39 Flat 1 & 2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000879,484,Herne Hill 8,EB061,EB061,67,Council code match
+BD000880,485,Herne Hill 10-12 Flats 1-10,EB061,EB061,67,Council code match
+BD000881,486,Herne Hill 14,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000883,487,Brixton Road 309/313 Flats A-K,ENBR2,ENBR2,65,Council code match
+BD000884,488,Paulet Road 91 Flats 1-3,ENNL7,ENNL7,42,Council code match
+BD000860,489,Paulet Road 127 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD003848,490,"Paulet Road 129, Flats 1 & 2",ENNL7,ENNL7,42,Council code match
+BD000861,491,Paulet Road 133 Flats 1 2&3,ENNL7,ENNL7,42,Council code match
+BD000862,492,Lilford Road 38 A&B,ENBR2,ENBR2,65,Council code match
+BD000863,493,Lilford Road 40 A&B,ENBR2,ENBR2,65,Council code match
+BD000864,494,Lilford Road 44 A&B,ENBR2,ENBR2,65,Council code match
+BD000886,495,Lilford Road 56 A&B,ENBR2,ENBR2,65,Council code match
+BD000887,496,Lilford Road 58 A&B,ENBR2,ENBR2,65,Council code match
+BD000888,497,Paulet Road 97 Flats 1 & 2,ENNL7,ENNL7,42,Council code match
+BD000889,498,Paulet Road 99 Flats 1-4,ENNL7,ENNL7,42,Council code match
+BD000890,499,Paulet Road 67-133,ENNL7,ENNL7,42,Council code match
+BD000891,500,Paulet Road 121 A+B,ENNL7,ENNL7,42,Council code match
+BD003602,501,Paulet Road 123 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD000892,502,Paulet Road 131 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD003629,503,Loughborough Park (67),ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000895,504,Camberwell New Road 194 A&B,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD000896,505,Brixton Road 197 A-C,ENNL7,ENNL7,42,Council code match
+BD000897,506,Brixton Road 199a B C & 201,ENNL7,ENNL7,42,Council code match
+BD003510,507,Brixton Road 207 Flats 1-3,ENNL7,ENNL7,42,Council code match
+BD000898,508,Brixton Road 209 Flats 1 2 & 3,ENNL7,ENNL7,42,Council code match
+BD003268,509,Brixton Road 213 (A-C),ENNL7,ENNL7,42,Council code match
+BD003698,510,Brixton Road 215 A-C,ENNL7,ENNL7,42,Council code match
+BD000899,511,Brixton Road 217 A-C,ENNL7,ENNL7,42,Council code match
+BD000900,512,Brixton Road 219 Flats A-C,ENNL7,ENNL7,42,Council code match
+BD000901,513,Brixton Road 221 A-C,ENNL7,ENNL7,42,Council code match
+BD000902,514,Brixton Road 223 A-C,ENNL7,ENNL7,42,Council code match
+BD000903,515,Brixton Road 225 A-C,ENNL7,ENNL7,42,Council code match
+BD000904,516,Brixton Road 227 -229,ENNL7,ENNL7,42,Council code match
+BD003486,517,Mostyn Road 3 Flat 1-4,ENNL7,ENNL7,42,Council code match
+BD000906,518,Mostyn Road 5 Flat 1-5,ENNL7,ENNL7,42,Council code match
+BD000908,519,Vassall Road 48-52,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD000910,520,Vassall Road 72,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD003596,521,Vassall Road 78 Flats 1-4,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD000912,522,Arlingford Road 6 Flats 1 2 & 3,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000913,523,Arlingford Road 37-39,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000914,524,Arlingford Road 44,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000915,525,Arlingford Road 57,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD003700,526,Arlingford Road 61,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000916,527,Arlingford Road 64 Flats 1&2,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000917,528," Arlingford Road 67, Flats 1,2 & 3",ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000919,529,Arlingford Road 71,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000920,530,Bankton Road 19 Flats 1&2,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD003605,531,Brailsford Road 6 And 8a,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000922,532,Brailsford Road 10 & 12,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD003606,533,Brailsford Road 16 16b And 18,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000923,534,Brailsford Road 20,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000924,535,Brailsford Road 32 A-C,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000925,536,Brailsford Road 51,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000926,537,Brixton Water Lane 40-42,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD000927,538,Dalberg Road 4,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000928,539,Dulwich Road 35,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000930,540,Dulwich Road 41,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000931,541,Effra Road 9,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000932,542,"Effra Road 15 (Flats 1, 2 & 3)",ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD003988,543,"17 Effra Road, Flats 1, 2 & 3",ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000933,544,Effra Road 35 Flats 1-4,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000935,545,Kellett Road Flats 1-5 House No S 6-8,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000936,546,Kellett Road 17-19,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000937,547,Kellett Road Flats 1-5 House No S 21-23,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000938,548,Kellett Road Flats 1-5 House No S 29-31,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000939,549,Kellett Road 35 A & B,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000940,550,Kellett Road 39 A-C,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000941,551,Kellett Road 40 Flat 1-4,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000942,552,Kellett Road 43 A & B,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000943,553,Kellett Road 56 Flats A-C,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000944,554,Kellett Road 63 Flats 1&2,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000945,555,Kellett Road 67 Flat 1-3,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000946,556,"Kellet Road 79, Flats 1-3",ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000950,557,Railton Road 85-93,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000951,558,Railton Road 129 + 129a,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000952,559,Railton Road 142 A & B,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000953,560,Rattray Road 53-59,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD003754,561,Rattray Road 55 - Flats 1 And 2,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD003752,562,Rattray Road 57 - Flats A And B,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD003753,563,Rattray Road 59 - Flats 1 And 2,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000955,564,Saltoun Road 48,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000956,565,Cormont Road 13 Flats 1-3,ENNL7,ENNL7,42,Council code match
+BD000959,566,Saltoun Road 35 Flat 1-3,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000960,567,Saltoun Road 37 Flats 1-3,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD000961,568,St Johns Crescent 20,ENBR2,ENBR2,65,Council code match
+BD003832,569,Templar Street (4-4a),ENNL7,ENNL7,42,Council code match
+BD000962,570,Welby Street 7 1st/2nd Fl & Grd Floor,ENNL7,ENNL7,42,Council code match
+BD000963,571,Lilford Road 19 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD000964,572,Coldharbour Lane 275a Flats 1&2,ENBR2,ENBR2,65,Council code match
+BD003531,573,Moorland Road 21 Flat 1 & 2,ENBR2,ENBR2,65,Council code match
+BD003704,574,Moorland Road 15,ENBR2,ENBR2,65,Council code match
+BD000893,575,Loughborough Park (65),ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000966,576,Moorland Road 1-3,ENBR2,ENBR2,65,Council code match
+BD000967,577,"Penford Street 14-Flats 1, 2 & 3",ENNL7,ENNL7,42,Council code match
+BD000968,578,Fawnbrake Road 31,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000970,579,Haredale Road 15,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000971,580,Burton Road 97,ENNL7,ENNL7,42,Council code match
+BD000974,581,Loughborough Road 28-30,ENBR2,ENBR2,65,Council code match
+BD000972,582,Loughborough Road 22 A&B,ENBR2,ENBR2,65,Council code match
+BD000976,583,Knatchbull Road 121,ENNL7,ENNL7,42,Council code match
+BD000978,584,Burton House 1-14,EA078,EA078,68,Council code match
+BD000979,585,Knatchbull Road 103,ENNL7,ENNL7,42,Council code match
+BD003567,586,Knatchbull Road 105,ENNL7,ENNL7,42,Council code match
+BD000980,587,Inglis Street Flats 1 & 2,ENNL7,ENNL7,42,Council code match
+BD000981,588,Loughborough Road 32,ENBR2,ENBR2,65,Council code match
+BD000982,589,Loughborough Road 34,ENBR2,ENBR2,65,Council code match
+BD000983,590,Loughborough Road 36a + 36b,ENBR2,ENBR2,65,Council code match
+BD003524,591,Burton Rd 74 Flats 1&2,ENNL7,ENNL7,42,Council code match
+BD000984,592,Loughborough Road 42a 42b & 42c,ENBR2,ENBR2,65,Council code match
+BD000985,593,Loughborough Road 44 A & B,ENBR2,ENBR2,65,Council code match
+BD000988,594,Burton Road 129 A-C,ENNL7,ENNL7,42,Council code match
+BD000989,595,Penford Street 6-8,ENNL7,ENNL7,42,Council code match
+BD000990,596,Penford Street 10 Flats 1-3,ENNL7,ENNL7,42,Council code match
+BD000991,597,Knatchbull Road 62 Flats 1 & 2,ENNL7,ENNL7,42,Council code match
+BD000992,598,Templar Street 6 1 & Grd Fl,ENNL7,ENNL7,42,Council code match
+BD000993,599,Penford Street 16 Flats 1 2&3,ENNL7,ENNL7,42,Council code match
+BD000994,600,Loughborough Road 50 F1 & 2,ENBR2,ENBR2,65,Council code match
+BD000995,601,Akerman Road 8 1&2,ENNL7,ENNL7,42,Council code match
+BD000996,602,Penford Street 13 Flat 1 2&3,ENNL7,ENNL7,42,Council code match
+BD000997,603,Welby Street 1 1st/2nd Fl & Grd Floor,ENNL7,ENNL7,42,Council code match
+BD000998,604,Templar Street 8,ENNL7,ENNL7,42,Council code match
+BD001000,605,Lilford Road 43,ENNL7,ENNL7,42,Council code match
+BD001001,606,Loughborough Road 16-18,ENBR2,ENBR2,65,Council code match
+BD001002,607,Penford Street 9 Flats 1-3,ENNL7,ENNL7,42,Council code match
+BD001003,608,Templar Street 12,ENNL7,ENNL7,42,Council code match
+BD003500,609,Penford Street 3 Flats 1-3,ENNL7,ENNL7,42,Council code match
+BD001006,610,Knatchbull Road 117 Flats 1-3,ENNL7,ENNL7,42,Council code match
+BD003595,611,Loughborough Road 48a + 48b,ENBR2,ENBR2,65,Council code match
+BD001007,612,Knatchbull Road 65,ENNL7,ENNL7,42,Council code match
+BD001008,613,Knatchbull Road 55 Flats A & B,ENNL7,ENNL7,42,Council code match
+BD003672,614,Lilford Road 47,ENNL7,ENNL7,42,Council code match
+BD003603,615,Upstall Street 1   A+B,ENNL7,ENNL7,42,Council code match
+BD001009,616,Burton Road 103 Flats 1-4,ENNL7,ENNL7,42,Council code match
+BD001010,617," Upstall Street, 5",ENNL7,ENNL7,42,Council code match
+BD001011,618,Burton Road 1-4 101,ENNL7,ENNL7,42,Council code match
+BD001012,619,Knatchbull Road 51 Flats A B&C,ENNL7,ENNL7,42,Council code match
+BD001013,620,Burton Road 94 Flats 1-3,ENNL7,ENNL7,42,Council code match
+BD001014,621,Calais Gate 1-48,EA078,EA078,68,Council code match
+BD001015,622,Coligny Court 1-9,EA078,EA078,68,Council code match
+BD001016,623,Knatchbull Road 85,ENNL7,ENNL7,42,Council code match
+BD001017,624,Knatchbull Road 95,ENNL7,ENNL7,42,Council code match
+BD001018,625,Templar Street 3,ENNL7,ENNL7,42,Council code match
+BD001019,626,Mackie House 1-12,EB077,EB077,69,Council code match
+BD001020,627,Mackie House 13-24,EB077,EB077,69,Council code match
+BD003877,628,Granville House (1-8) ,EA095,EA095,70,Council code match
+BD001021,629,Homer House 1-8,EA095,EA095,70,Council code match
+BD001022,630,Oval House 1-8,EA095,EA095,70,Council code match
+BD003564,631,"Mervan Road 20 Flats 1,2,3 And 18",ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD001024,632,Mervan Road 22 Flats 1&2,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD001029,633,Foxley Road 21 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001030,634,Foxley Road 23 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001031,635,Foxley Road 25 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001032,636,Foxley Road 29 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001033,637,Foxley Road 31 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001034,638,Foxley Road 33 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001035,639,Foxley Road 35 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001036,640,Foxley Road 37 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001037,641,Vassall Road 105 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD003513,642,Vassall Road 107 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001038,643,Vassall Road 109 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001039,644,Vassall Road 111 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001040,645,Vassall Road 113 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001041,646,Vassall Road 115 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001042,647,Vassall Road 121 Flats 1 B C&D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD003580,648,Vassall Road 123 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001043,649,Foxley Road 32 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001044,650,Foxley Road 34 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001045,651," Foxley Road, 38 A-D",ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001046,652,Foxley Road 40 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001047,653,Foxley Road 42 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001048,654,Foxley Road 44 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001049,655,Foxley Road 46 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001050,656,Foxley Road 48 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001051,657,Vassall Road 93 A-F,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001052,658,Vassall Road 95 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001053,659,Vassall Road 99 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001054,660,Brixton Road 91 A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001055,661,Brixton Road 95 A-E,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001056,662,Brixton Road 97 Flats A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001057,663,Brixton Road 99 A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001058,664,Brixton Road 105a-D Non-Block,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD003471,665,Brixton Hill 107 A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001059,666,Brixton Road 109 A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD0003590,667,Brixton Road 113 (A-D),ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001060,668,Brixton Road 115 Flats A-E,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001061,669,Brixton Road 117-119,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001062,670,Brixton Road 121 A-E,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001063,671,Brixton Road 123 A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001064,672,Brixton Road 125 A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001065,673,Brixton Road 127 Flat A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001066,674,Brixton Road 131 A B C & D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001067,675,Brixton Road 133 A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD003472,676,Brixton Road 137 A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD003680,677,Brixton Road 141,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001068,678,Birch House 1-48,EA115,EA115,73,Council code match
+BD003631,679,Booth House 1-16,EA115,EA115,73,Council code match
+BD001069,680,Brereton 1-20,EA115,EA115,73,Council code match
+BD001070,681,Cherry Close 1-33,EA115,EA115,73,Council code match
+BD001071,682,Cherry Close 34-66 Cons,EA115,EA115,73,Council code match
+BD001073,683,Dearmer House 1-30,EA115,EA115,73,Council code match
+BD001074,684,Ellacombe House 1-20,EA115,EA115,73,Council code match
+BD001075,685,Greenleaf Close 1-33,EA115,EA115,73,Council code match
+BD001076,686,Greenleaf Close 34-66,EA115,EA115,73,Council code match
+BD001072,687,Hardham House 1-27,EA115,EA115,73,Council code match
+BD001077,688,Haworth House 1-15 Cons,EA115,EA115,73,Council code match
+BD001078,689,Heywood House 1-27 Cons,EA115,EA115,73,Council code match
+BD001079,690, Bartell House 1-26 Cons,EA115,EA115,73,Council code match
+BD001080,691,Ecclestone House 1-24,EA115,EA115,73,Council code match
+BD001081,692,Hathersley House 1-16,EA115,EA115,73,Council code match
+BD001082,693,Holdsworth House 1 - 20,EA115,EA115,73,Council code match
+BD001083,694,Holt House 1-36,EA115,EA115,73,Council code match
+BD001084,695,Irby House 1-36 Cons,EA115,EA115,73,Council code match
+BD001085,696,Lansdell House 1-48,EA115,EA115,73,Council code match
+BD001086,697,Laughton House 1-24,EA115,EA115,73,Council code match
+BD001087,698,Lomley House 1-28 Cons,EA115,EA115,73,Council code match
+BD001088,699,Povey House 1-20,EA115,EA115,73,Council code match
+BD001089,700,Purser House 1-110,EA115,EA115,73,Council code match
+BD001090,701,Rudhall House 1-27,EA115,EA115,73,Council code match
+BD001091,702,Scarsbrook House 1-24,EA115,EA115,73,Council code match
+BD001092,703,Tendring House 1-20,EA115,EA115,73,Council code match
+BD001094,704,Tulse House 1-54,EA115,EA115,73,Council code match
+BD001095,705,Washbrook House 1-20,EA115,EA115,73,Council code match
+BD001096,706,Woodruff House 1-20 Cons,EA115,EA115,73,Council code match
+BD001097,707,Fleet House 1-20,EA018,EA018,74,Council code match
+BD001098,708,Langbourne House 1-20,EA018,EA018,74,Council code match
+BD001099,709,Meath House 1-44,EA077,EA077,75,Council code match
+BD001100,710,Regent Road 1a-11,EA077,EA077,75,Council code match
+BD001102,711,Sharebourne House 1-6,EA018,EA018,74,Council code match
+BD001103,712,Turnmill House 1-12,EA018,EA018,74,Council code match
+BD001104,713,Vassall Road 101 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001105,714,Brixton Road 93,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001106,715,Brixton Road 139 A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD001108,716,Camberwell New Road 88a & 88b,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001109,717,Camberwell New Road 90a & 90b,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001110,718,Camberwell New Rd 106 & 106a,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001111,719,Camberwell New Road 108 & 108a,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001113,720,Camberwell New Road 116,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001115,721,Camberwell New Road 176,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001117,722," Camberwell New Road 186 A,B&C",ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001118,723,The Woodlands 1-6 Cons,EA046,EA046,76,Council code match
+BD001119,724,The Caxtons 7-12,EA046,EA046,76,Council code match
+BD003878,725,Vassall Road 100 A-C,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001120,726,Vassall Road 104 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD003611,727,Vassall Road 106 A-E,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001121,728,Vassall Road 110 A-D,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001122,729,Foxley Road 15 17 19,ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD001123,730,Josephine Avenue 28,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD001124,731,Elam Close 1-12,EA053,EA053,78,Council code match
+BD001125,732,Elam Close 13-31,EA053,EA053,78,Council code match
+BD001126,733,Elam Close 32-49,EA053,EA053,78,Council code match
+BD001127,734,Spicer Close 5-27,EA053,EA053,78,Council code match
+BD001128,735,Spicer Close 29-81(Odd),EA053,EA053,78,Council code match
+BD001129,736,Spicer Close 83-121,EA053,EA053,78,Council code match
+BD001131,737,Minet Road 26 A-B,ENBR2,ENBR2,65,Council code match
+BD001132,738,Minet Road 28 A & B,ENBR2,ENBR2,65,Council code match
+BD001133,739,Minet Road 32 A & B,ENBR2,ENBR2,65,Council code match
+BD001134,740,Minet Road 36 A & B,ENBR2,ENBR2,65,Council code match
+BD001135,741,Lilford Road 14 A & B,ENBR2,ENBR2,65,Council code match
+BD001136,742,Lilford Road 16 A & B,ENBR2,ENBR2,65,Council code match
+BD001137,743,Lilford Road 20 A-B,ENBR2,ENBR2,65,Council code match
+BD001139,744,Horle Walk 1-34 Cons,EA053,EA053,78,Council code match
+BD001140,745,Horle Walk 35-54,EA053,EA053,78,Council code match
+BD001141,746,Gibbs Square 7-10,EA011,EA011,79,Council code match
+BD001142,747,Gibbs Square 11-14,EA011,EA011,79,Council code match
+BD001143,748,Gibbs Square 15-18,EA011,EA011,79,Council code match
+BD001144,749,Gibbs Square 21-22,EA011,EA011,79,Council code match
+BD003819,750,Gibbs Close (7-8),EA011,EA011,79,Council code match
+BD001145,751,Gibbs Close 9-10,EA011,EA011,79,Council code match
+BD001146,752,Gibbs Close 15-18 Cons,EA011,EA011,79,Council code match
+BD001151,753,Durning Road 37-43,EA011,EA011,79,Council code match
+BD001153,754,Durning Road 45-51,EA011,EA011,79,Council code match
+BD001159,755,Tivoli Road 80-86,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001166,756,Tivoli Road 127 A & B,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001168,757,Dassett Road 54,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001171,758,Knights Hill 250-252,EA088,EA088,81,Council code match
+BD001173,759,Furneaux Avenue 9-11,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001174,760,Furneaux Avenue 13-15,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001175,761,Furneaux Avenue 21-23,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD003487,762,Furneaux Avenue 25-31,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001176,763,Furneaux Avenue 25-27,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001177,764,Furneaux Avenue 29-31,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001180,765,Furneaux Avenue 33-39,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001181,766,Furneaux Avenue 41-47,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001182,767,Furneaux Avenue 49-51,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001183,768,Furneaux Avenue 53-55,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001184,769,Furneaux Avenue 57-59,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001185,770,Furneaux Avenue 65-71,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001186,771,St Gothard Road 15-21 Odd,EB108,EB108,82,Council code match
+BD001187,772,St Gothard Road 23-37,EB108,EB108,82,Council code match
+BD001189,773," St Denis Road 1,3,5,7",EA107,EA107,83,Council code match
+BD001190,774,St Denis Road 9 11 13 15,EA107,EA107,83,Council code match
+BD001193,775,Sanders House 1-12,EB100,EB100,84,Council code match
+BD001194,776,Sanders House 13-28,EB100,EB100,84,Council code match
+BD001178,777,Sanders House 29-42,EB100,EB100,84,Council code match
+BD001179,778,Portobello House 1-26 Cons,EA088,EA088,81,Council code match
+BD001195,779,Lake House 1-24 Cons,EA088,EA088,81,Council code match
+BD001196,780,Cedars House 1-24,EA088,EA088,81,Council code match
+BD001197,781,Cork Tree House 1-40,EA088,EA088,81,Council code match
+BD003514,782,Lindway 6-8,EA088,EA088,81,Council code match
+BD001199,783,Lindway 18-24,EA088,EA088,81,Council code match
+BD001200,784,Lakeview Road 1-8,EA088,EA088,81,Council code match
+BD001201,785,Lakeview Road 9-11,EA088,EA088,81,Council code match
+BD001204,786,Lakeview Road 15-25 Odd,EA088,EA088,81,Council code match
+BD001206,787,Lakeview Road 31-65 Odd,EA088,EA088,81,Council code match
+BD001209,788,Lakeview Road 77-91,EA088,EA088,81,Council code match
+BD001210,789,Lakeview Road 93-107,EA088,EA088,81,Council code match
+BD001211,790,Lakeview Road 109-123,EA088,EA088,81,Council code match
+BD001212,791,Lakeview Road 125-135,EA088,EA088,81,Council code match
+BD003535,792,Truslove Road 11-13,EA088,EA088,81,Council code match
+BD001215,793,Truslove Road 39 & 41,EA088,EA088,81,Council code match
+BD001216,794,Truslove Road 55-57,EA088,EA088,81,Council code match
+BD001217,795,Truslove Road 58-80,EA088,EA088,81,Council code match
+BD001218,796,Truslove Road 75 & 77,EA088,EA088,81,Council code match
+BD001219,797,Truslove Road 79-85,EA088,EA088,81,Council code match
+BD001221,798,Holderness Way 1-15,EA055,EA055,86,Council code match
+BD001222,799,Holderness Way 17-31,EA055,EA055,86,Council code match
+BD001226,800,The Crest 1-20,EA055,EA055,86,Council code match
+BD001227,801,Hook House 1-16,EA055,EA055,86,Council code match
+BD001228,802,Farnworth House 1-16 Cons,EA055,EA055,86,Council code match
+BD001229,803,Ruscoe House 1-18 Cons,EA055,EA055,86,Council code match
+BD001230,804,Sardeson House 1-18 Cons,EA055,EA055,86,Council code match
+BD001231,805,Cooper House 1a 1b 1c And 2-16 Cons,EA055,EA055,86,Council code match
+BD001232,806,Whittam House 1-18 Cons,EA055,EA055,86,Council code match
+BD001233,807,Renshaw House 1-18 Cons,EA055,EA055,86,Council code match
+BD001234,808,Acacia Court 1-12 Cons,EA045,EA045,87,Council code match
+BD001235,809,Alder Court 1-16,EA045,EA045,87,Council code match
+BD001236,810,Ash Court 1-12,EA045,EA045,87,Council code match
+BD001237,811,Beech Court 1-16,EA045,EA045,87,Council code match
+BD001238,812,Blackthorn Court 1-12,EA045,EA045,87,Council code match
+BD001239,813,Hawthorn Court 1-24 Cons,EA045,EA045,87,Council code match
+BD001240,814,Hazel Court 1-18 Cons,EA045,EA045,87,Council code match
+BD001241,815,Laburnam Court 1-12 Cons,EA045,EA045,87,Council code match
+BD001242,816,Sycamore Court 1-12 Cons,EA045,EA045,87,Council code match
+BD001243,817,Maple Court 1-12,EA045,EA045,87,Council code match
+BD001244,818,Cypress Court 1-8,EA045,EA045,87,Council code match
+BD001245,819,Lamberhurst Road 10-16,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001246,820,Lamberhurst Road 18-22a,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001247,821,St Julians Farm Road 124 Flats 1-6,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001249,822,Gipsy Road 2-12,EB051,EB051,89,Council code match
+BD001250,823,Gipsy Road 75-81,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001251,824,Gipsy Road 87-93,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001255,825,Summersell House 1-28 Cons,EA007,EA007,91,Council code match
+BD001256,826,Chaucer House 1-9,EA007,EA007,91,Council code match
+BD001257,827,Moore House 1-12,EA007,EA007,91,Council code match
+BD001258,828,Goodbehere House 1-12,EA007,EA007,91,Council code match
+BD001259,829,Morton House 1-18,EA007,EA007,91,Council code match
+BD001260,830,Astley House 1-16,EA007,EA007,91,Council code match
+BD001261,831,Bushell House 1-12,EA007,EA007,91,Council code match
+BD001262,832,Hogarth House 1-20,EA007,EA007,91,Council code match
+BD001263,833,Bligh House 1-12,EA007,EA007,91,Council code match
+BD001266,834,Windsor Close 13-36,EB118,EB118,92,Council code match
+BD001267,835,Windsor Close 47-58,EB118,EB118,92,Council code match
+BD001268,836,Claylands Court 1-21,EB031,EB031,93,Council code match
+BD001269,837,Charters Close 7-18,EA024,EA024,94,Council code match
+BD001270,838,Charters Close 19-30,EA024,EA024,94,Council code match
+BD001271,839,Charters Close 31-46,EA024,EA024,94,Council code match
+BD001272,840,Charters Close 47-58,EA024,EA024,94,Council code match
+BD001273,841,Charters Close 59-67,EA024,EA024,94,Council code match
+BD001274,842,Charters Close 68-81 Cons,EA024,EA024,94,Council code match
+BD001275,843,Rommany Court 1-12 Cons,EB095,EB095,95,Council code match
+BD001276,844,Pear Tree House 1-8,EA023,EA023,96,Council code match
+BD001277,845,Woodland Close 1-6,EB120,EB120,97,Council code match
+BD001278,846,Wiseman Court 1-28 Cons,EB119,EB119,98,Council code match
+BD001279,847,Charles Staunton House 1-16,EA119,EA119,99,Council code match
+BD001280,848,Jean Humbert House 1-16,EA119,EA119,99,Council code match
+BD001281,849,Josef Perrin House 1-16 Cons,EA119,EA119,99,Council code match
+BD001282,850,Lilian Rolfe House 1-16,EA119,EA119,99,Council code match
+BD001283,851,Odette House 1-16 Cons,EA119,EA119,99,Council code match
+BD001284,852,Robert Gerard House 1-24,EA119,EA119,99,Council code match
+BD001285,853,Violette Szabo House 1-24 Cons,EA119,EA119,99,Council code match
+BD001288,854,Bullfinch Court 1-12,EA093,EA093,101,Council code match
+BD001289,855,Gannet Court 1-12,EA093,EA093,101,Council code match
+BD001290,856,Petrel Court 1-12,EA093,EA093,101,Council code match
+BD001291,857,Heron Court 1-18,EA093,EA093,101,Council code match
+BD001292,858,Falcon Court 1-32,EA093,EA093,101,Council code match
+BD001293,859,Eagle Court 1-12,EA093,EA093,101,Council code match
+BD001294,860,Dunlin Court 1-12,EA093,EA093,101,Council code match
+BD001295,861,Dunnock Court 1-32,EA093,EA093,101,Council code match
+BD001296,862,Cormorant Court 1-32,EA093,EA093,101,Council code match
+BD001299,863,Fulmar Court 1-12,EA093,EA093,101,Council code match
+BD001300,864,Park Hall Road 23-31 Odd,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001301,865,Norwood Road 399,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001302,866,Dassett Road 32-36 Even,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001303,867,Hillside Gardens 1-16,EA054,EA054,103,Council code match
+BD001304,868,Hillside Gardens 17-28,EA054,EA054,103,Council code match
+BD001305,869,Redhill Court 1-4,EA054,EA054,103,Council code match
+BD001306,870,Redhill Court 5-22,EA054,EA054,103,Council code match
+BD001307,871,Beaufoy House 1-40 Inc 8a&B,EA131,EA131,104,Council code match
+BD001308,872,Chapman House 1-12,EA131,EA131,104,Council code match
+BD001309,873,Easton House 1-30,EA131,EA131,104,Council code match
+BD001310,874,Edridge House 1-8,EA131,EA131,104,Council code match
+BD001311,875,Kershaw House 1-6,EA131,EA131,104,Council code match
+BD003835,876,Snowe House,EA131,EA131,104,Council code match
+BD001312,877,Thanet House 1-12,EA131,EA131,104,Council code match
+BD003623,878,Wakeling House (1-8),EA131,EA131,104,Council code match
+BD001313,879,Gleneldon Road 63-73 Inc A'S Odd,EB052,EB052,105,Council code match
+BD001314,880,Somerville Court,EB102,EB102,106,Council code match
+BD003860,881,Coniston Court - 63 63a 65 65a 67 67a,EB035,EB035,107,Council code match
+BD001316,882,Coyners Road 25 27& 27a,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001317,883,Christchurch Road 12,EB029,EB029,109,Council code match
+BD001318,884,Charles Mills Court 1-12,EB024,EB024,110,Council code match
+BD001319,885,Douglas Robinson Court 1-9,EB041,EB041,111,Council code match
+BD001320,886,Streatham High Road 247-269,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001321,887,Streatham High Road 357-359,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003534,888,Streatham High Road 361 Flats A-C,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001322,889,Streatham High Road 363-367,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001323,890,Streatham High Road 582 Flats 1-26,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003578,891,"Bournvale Road 27,29,39,41,43 & 45",EB012,EB012,112,Council code match
+BD001325,892,St Anselms Court 1-12,EB107,EB107,114,Council code match
+BD001326,893,St Anselms Court 13-18,EB107,EB107,114,Council code match
+BD001327,894,St Anselms Court 19-36,EB107,EB107,114,Council code match
+BD001328,895,Albert Carr Gardens 1-39,EA001,EA001,115,Council code match
+BD001329,896,Albert Carr Gardens 4-40,EA001,EA001,115,Council code match
+BD001330,897,Albert Carr Gardens 41-71 (Odd),EA001,EA001,115,Council code match
+BD001331,898,Albert Carr Gardens 42-88,EA001,EA001,115,Council code match
+BD001332,899,Albert Carr Gardens 73-103,EA001,EA001,115,Council code match
+BD001333,900,Albert Carr Gardens 105-119,EA001,EA001,115,Council code match
+BD001334,901,Albert Carr Gardens 121-135,EA001,EA001,115,Council code match
+BD001335,902,Estreham Road 40-41,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001336,903,Estreham Road 42-43,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001337,904,Estreham Road 46!47,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001338,905,Estreham Road 48-51,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001339,906,Estreham Road 52-55,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001340,907,Estreham Road 56 57,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001341,908,Estreham Road 60-63,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001342,909,Hopton Road 2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001343,910,Hopton Road 13,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001344,911,Hopton Road 71 Flats 1-5,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001345,912,Hopton Court 17 - 21 Inc A'S Odd,EB064,EB064,116,Council code match
+BD001346,913,Russell Court 1-12,EB098,EB098,117,Council code match
+BD001347,914,Russell Court 13-24,EB098,EB098,117,Council code match
+BD001348,915,Russell Court 25-36,EB098,EB098,117,Council code match
+BD001350,916,Grasmere Road 2-24,EB054,EB054,118,Council code match
+BD001353,917,Madeira Road 22-32,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001354,918,Oakdale Road 7 Flats A-C,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001355,919,Oakdale Road 9 9b 10 10a 11 11a 11b 11c,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001356,920,Oakdale Road 19 19a 20 20a 21&21a,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001357,921,Oakdale Road 22-24,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001358,922,Oakdale Road 25-27,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001359,923,Roupell Road 1-35,EB097,EB097,119,Council code match
+BD001360,924,Abbess Close 13-28,EA038,EA038,120,Council code match
+BD001361,925,Abbess Close 29-40,EA038,EA038,120,Council code match
+BD001363,926,Berwyn Road 3 3a 5 & 5b,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001364,927,Hawarden Grove 31-37,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001365,928,Norwood Road 86-92,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001366,929,Norwood Road 317 Flats 1-8,EB084,EB084,121,Council code match
+BD001378,930,Lanercost Close 1 Flats 1-28,EA067,EA067,122,Council code match
+BD001379,931,Fern Lodge 1-32 Cons,EA045,EA045,87,Council code match
+BD001381,932,William Brown Court 1-20,EB117,EB117,123,Council code match
+BD001383,933,Alexandra Walk 10-24,EB002,EB002,124,Council code match
+BD001384,934,Maytree Walk 3-4,EB081,EB081,125,Council code match
+BD001385,935,Maytree Walk 7-8,EB081,EB081,125,Council code match
+BD001386,936,Maytree Walk 11-12,EB081,EB081,125,Council code match
+BD001387,937,H/Land Rd16-22 Plane Tr Wk1-11 Vicars2/4,EA023,EA023,96,Council code match
+BD001390,938,Bankside Way 1-20 Cons,EA023,EA023,96,Council code match
+BD001392,939,City Prospect 1-30,EA023,EA023,96,Council code match
+BD001394,940,Oakwood Drive 21-30,EA023,EA023,96,Council code match
+BD001396,941,Wychwood Way 1-10 Cons,EA023,EA023,96,Council code match
+BD001400,942,Wychwood Way 37-46,EA023,EA023,96,Council code match
+BD001401,943,Northwood Way 1-10,EA023,EA023,96,Council code match
+BD001402,944,Northwood Way 11-20 Cons,EA023,EA023,96,Council code match
+BD001403,945,Northwood Way 21-30 Cons,EA023,EA023,96,Council code match
+BD001404,946,Northwood Way 31-40 Cons,EA023,EA023,96,Council code match
+BD001407,947,Valley Prospect 1-30,EA023,EA023,96,Council code match
+BD001408,948,London Prospect 1-30 Cons,EA023,EA023,96,Council code match
+BD001409,949,Lambeth Prospect 1-30 Cons,EA023,EA023,96,Council code match
+BD001410,950,Rommany Prospect 1-30 Cons,EA023,EA023,96,Council code match
+BD001411,951,Longmead House 1-36 Cons,EA129,EA129,126,Council code match
+BD001412,952,Pondfield House 1-36,EA129,EA129,126,Council code match
+BD001413,953,Hallane House 1-28,EA129,EA129,126,Council code match
+BD001414,954,Levehurst House 1-28,EA129,EA129,126,Council code match
+BD001432,955,Pathfield Road 19-29 Odd,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001433,956,Pathfield Road 22-26 Even,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001434,957,Rotherhill Avenue 1-8 Cons,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001435,958,Stanthorpe Close 1-6 11-16,EB109,EB109,127,Council code match
+BD001436,959,Stanthorpe Close 7-10 17-20 Cons,EB109,EB109,127,Council code match
+BD001447,960,Ryan Court 2-70,EA097,EA097,128,Council code match
+BD001460,961,Highland Road 5-15,EA023,EA023,96,Council code match
+BD001462,962,Highland Road 41-49,EA023,EA023,96,Council code match
+BD001463,963,Vicars Oak Road 13-37,EA023,EA023,96,Council code match
+BD001464,964,Central Hill 2-14,EA023,EA023,96,Council code match
+BD001465,965,Central Hill 50-54,EA023,EA023,96,Council code match
+BD001466,966,Boscombe Gardens 1-34,EA014,EA014,130,Council code match
+BD003742,967,Linton Grove (29-35) Odds,EA071,EA071,131,Council code match
+BD003707,968,Linton Grove 51-63 Odds,EA071,EA071,131,Council code match
+BD001470,969,Linton Grove 66-80 Even,EA071,EA071,131,Council code match
+BD001473,970,Darlington Road 8-24,EA071,EA071,131,Council code match
+BD001477,971,Darlington Road 40-54 Even,EA071,EA071,131,Council code match
+BD001479,972,Eden Road 9-15(Odd),EA071,EA071,131,Council code match
+BD001481,973,Eden Road 31-45 Odd,EA071,EA071,131,Council code match
+BD001484,974,Ladas Road 80-86 Even,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001487,975,Ladas Road 102-116,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001488,976,Tivoli Road 48-64 Even,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001489,977,Millhouse Place 1-9 Cons,EA071,EA071,131,Council code match
+BD001490,978,Millhouse Place 14-17 Cons,EA071,EA071,131,Council code match
+BD001494,979,Mount Pleasant 4-10 Even,EB082,EB082,133,Council code match
+BD001498,980,Linton Grove 65-79,EA071,EA071,131,Council code match
+BD001499,981,Battenburg Walk 1-6 9-20 23-28 31-36,EA006,EA006,135,Council code match
+BD001501,982,Brabourne Close 1-24,EA006,EA006,135,Council code match
+BD001511,983,Woodcote Place 4-11 Cons,EA071,EA071,131,Council code match
+BD003739,984,Str005449-Dunbar Street (36-44),EA040,EA040,136,Council code match
+BD001520,985,Dunbar Street 45-63,EA040,EA040,136,Council code match
+BD001523,986,Dunelm Grove 1-19,EA040,EA040,136,Council code match
+BD003786,987,Dunelm Grove 2-8 (Evens),EA040,EA040,136,Council code match
+BD003661,988,Dunelm Grove 18-26,EA040,EA040,136,Council code match
+BD001530,989,Dunelm Grove 60-68 Even,EA040,EA040,136,Council code match
+BD001532,990,Yeoman Close 6 & 7,EA050,EA050,137,Council code match
+BD001533,991,Yeoman Close 9 & 10,EA050,EA050,137,Council code match
+BD001536,992,Yeoman Close 20 & 21,EA050,EA050,137,Council code match
+BD001540,993,Yeoman Close 27 & 28,EA050,EA050,137,Council code match
+BD001543,994,Yeoman House 33 & 35,EA050,EA050,137,Council code match
+BD001546,995,St Bernards Close 6-9,EA033,EA033,138,Council code match
+BD001549,996,St Bernards Close 14-20,EA033,EA033,138,Council code match
+BD001550,997,St Bernards Close 21-28,EA033,EA033,138,Council code match
+BD003735,998,Champness Close (1-7),EA033,EA033,138,Council code match
+BD001552,999,Champness Close 9-15,EA033,EA033,138,Council code match
+BD003927,1000,"St Gothard Road 14, Flat A-D",EB108,EB108,82,Council code match
+BD001570,1001,St Gothard Rd 2 A-F,EB108,EB108,82,Council code match
+BD001571,1002,St Gothard Rd 4 A-F,EB108,EB108,82,Council code match
+BD001572,1003,St Gothard Rd 6 Flats A-F,EB108,EB108,82,Council code match
+BD001573,1004,Rommany Road 205-219,EB096,EB096,139,Council code match
+BD001574,1005,St Gothard Road 56-62,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001577,1006,Burrow Walk 5-6 14-15 18-,EA065,EA065,140,Council code match
+BD001607,1007,Franklin Close 17-22,EA050,EA050,137,Council code match
+BD001608,1008,Franklin Close 28-41 Cons,EA050,EA050,137,Council code match
+BD001609,1009,Friar Mews 1-43 Con,EA050,EA050,137,Council code match
+BD003571,1010,Curtisfield Road 24 - 28 Even,EA116,EA116,142,Council code match
+BD001611,1011,Curtisfield Road 30-48,EA116,EA116,142,Council code match
+BD001613,1012,James Boswell Close 10 & 11,EA116,EA116,142,Council code match
+BD001614,1013,James Boswell Close 16&17,EA116,EA116,142,Council code match
+BD001615,1014,Samuel Johnson Close 6-8,EA116,EA116,142,Council code match
+BD001616,1015,Samuel Johnson Close 24-29,EA116,EA116,142,Council code match
+BD001621,1016,St Gothard Rd 8 Flats A-F,EB108,EB108,82,Council code match
+BD001625,1017,Berry Lane 1-24,EA033,EA033,138,Council code match
+BD001628,1018,Francis Barber Close 4-9,EA116,EA116,142,Council code match
+BD001629,1019,Francis Barber Close 10-12,EA116,EA116,142,Council code match
+BD001630,1020," Francis Barber Close, 16-18",EA116,EA116,142,Council code match
+BD003777,1021,Francis Barber Close 22-26,EA116,EA116,142,Council code match
+BD003779,1022,St Kitts Terrace (1-5),EA008,EA008,143,Council code match
+BD001650,1023," St Kitts Terrace, 33 & 34",EA008,EA008,143,Council code match
+BD003748,1024,St Kitts Terrace 43-48,EA008,EA008,143,Council code match
+BD001653,1025,Rommany Road 151 A-D,EB096,EB096,139,Council code match
+BD001656,1026,Bristow Road 28-38,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001657,1027,Bristow Road 2-8 Even,EA008,EA008,143,Council code match
+BD003677,1028,Well Close 47-49,EA116,EA116,142,Council code match
+BD003499,1029,Well Close 1 - 6,EA116,EA116,142,Council code match
+BD001671,1030,Well Close 7 8 & 9,EA116,EA116,142,Council code match
+BD003690,1031,Hamilton Road 60 & 60a,EB057,EB057,144,Council code match
+BD001672,1032,Alexandra Drive 6,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001674,1033,Gipsy Road 121 Flats 1&2,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001676,1034,Lunham Road 2 Flat 1-5,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001677,1035,Lunham Road 14 A-E,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD003675,1036,Camden Hill Road 31,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001678,1037,Harpenden Road 1 Flat 1&2,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001679,1038,Knights Hill 144,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001680,1039,Knights Hill 159,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001681,1040,Wolfington Road 78,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001682,1041,Hainthorpe Road 2,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001683,1042,St Julians Farm Road 17 Flats 1&2,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001684,1043,Broxholm Road 52 Flats 1&2,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001685,1044,Selsdon Road 35 Flats 1 & 2,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001687,1045,Thurlby Road 9,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001688,1046,Thurlby Road 16,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD003573,1047,1 Casewick Flats 1 - 3,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001689,1048,Casewick Road 155-157,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001690,1049,Casewick Road 167 & 169,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001692,1050,Lanercost Road 35 Flats 1-3,EA067,EA067,122,Council code match
+BD003713,1051,Rosendale Road 61 Flats 1&2,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD003577,1052,Rosendale Road 52 (1 & 2),ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD003525,1053,Dassett Road 12 Flats 1 & 2,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001699,1054,Maley Avenue 5,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001700,1055,Maley Avenue 6,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001703,1056,Chestnut Road 67 A&B,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001705,1057,Rosendale Road 85 Flats 1-2,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001710,1058,Parkhall Road 9a + 9b,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD003290,1059,Chatsworth Way 15,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001711,1060,Broxholm Road 78 Flats 1 2 3,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001712,1061,Clytha Court 1-12,EB034,EB034,147,Council code match
+BD001715,1062,Lanercost Road 1-3 Flats 1-8,EA067,EA067,122,Council code match
+BD001716,1063,Maranda Court 86-92,EB079,EB079,149,Council code match
+BD003662,1064,Alexandra Drive 3 Flats 1-3,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001717,1065,Chestnut Road 72,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001718,1066,Buckleigh Road 46,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001719,1067,Gleneldon Road 44 Flats 1&2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001720,1068,Lewin Road 81,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001721,1069,Westwell Road 16,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001722,1070,Garrads Road 1 Flats 1-4,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001725,1071,Harborough Road 41 &43,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001727,1072,Harborough Road 114-116,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001728,1073,Valley Road 138-140,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001730,1074,Valley Road 162-164,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001731,1075,Harborough Road 98-100,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001732,1076,Mount Ephraim Road Flats 1-8,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001734,1077,Ellison Road 182-184,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001735,1078,Ellison Road 186-188,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001737,1079,Christchurch Road 74,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD001738,1080,Babington Road 7 9 11,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001739,1081,Babington Road 19 21 23,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001740,1082,Babington Road 25 27 29,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001741,1083,Babington Road 37 39 41,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001742,1084,Ellison Road 137 139,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003657,1085,Jasper Road 34 Flats A&B,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001744,1086,Jasper Road 36 Flats 1 & 2,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD003581,1087,Jasper Road 38 (A & B & C ),ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001745,1088,Jasper Road 52-54,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001747,1089,Ashurst Gardens 2-3,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD003532,1090,"Rosendale Road 256 Flat 1, 2 & 3",ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001752,1091,Thurlow Park Road 77,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD003516,1092,Trinity Rise  42 1&2,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001757,1093,Wavertree Road 35,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD001758,1094,Oakdale Road 16 Flats A&B,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001759,1095,Norfolk House Road 6 Flats 1&2,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001760,1096,Brancaster Road 11,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001761,1097,Angles Road 38,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001762,1098,Baldry Gardens 16 Flats 1&2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001763,1099,Broxholm Road 87 Flat 1-3,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD003406,1100,Northstead Road 7,ENST2,EX01,151,Existing street-property mapping; estate costs zero
+BD001764,1101,Lunham Road 4 Flat 1-4,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001767,1102,Lewin Road 75,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003544,1103,Drewstead Road - 44 Flats 1& 2,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001769,1104,Kempshott Road 49,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001770,1105,Wavertree Road 43,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD001771,1106,Conyers Road 15,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001772,1107,Conyers Road 18,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001773,1108,Fairmount Road 15,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003540,1109,Barrow Road 26 - Flat 1&2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001754,1110,Barrow Road 96,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001755,1111,Greyhound Lane 30 Flats 1 2 & 3,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001775,1112,Greyhound Lane 40,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001776,1113,Greyhound Lane 43,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001777,1114,Greyhound Lane 44 Flats 1&2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001778,1115,Greyhound Lane 49 Flats 1&2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001779,1116,Arragon Gardens 1 2&3 12,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001780,1117," Riggindale Road 8, Flats 1-5",ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001782,1118,Riggindale Road 98 Flats 1 & 2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001783,1119,Gleneagle Road 5!7,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001785,1120,Gleneldon Road 167,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001787,1121,Kingscourt Road 101 Flats 1 & 2,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD003543,1122,Copley Park 16 Flats 1 & 2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003247,1123,Lewin Road 27,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001788,1124,Riggindale Road 36 Flats 1-5,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001789,1125,Oakdale Road 33 Flat 1 2&3,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003620,1126,Westwell Road 13,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001791,1127,Madeira Road 58,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001792,1128,"Madeira Road 5, Flats 1-3",ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001793,1129,Hoadley Road 20,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001794,1130,Wyatt Park Road 40 Flats 1&2,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD001795,1131,Moorcroft Road 9,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001796,1132,Pathfield Road 41 Flat 1&2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001797,1133,Abbotswood Road 38,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001798,1134,Prentis Road 25,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001799,1135,Norfolk House Road 50,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001800,1136,Wavertree Road 39,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD001802,1137,Riggindale Road 72 Flats 1 2&3,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001803,1138,Northanger Road 25 A&B,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001804,1139,Westwell Road 34 F1&2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001806,1140,Wavertree Road 29,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD003547,1141,"Gleneagle Road 21 Flats 1, 2, 3 & 21a",ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001807,1142,Alexandra Drive 66 1 & 2,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001809,1143," Tankerville 31, Flat 1 & 2",ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001811,1144,Alexandra Drive 46 1 & 2,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD003231,1145,Pinfold Road 16,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001813,1146,Pathfield Road 5,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001816,1147,Kempshott Road 72,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001817,1148,Probyn Road 2a-2b,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD001818,1149,Alexandra Drive 52 1 & 2,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001819,1150,Leigham Court Road 286,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001821,1151,Leigham Court Road 288,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001823,1152,Maley Avenue 17,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001824,1153,Madeira Road 34,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001825,1154,Hopton Road 52,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001826,1155,"Kingscourt Road, 110 Flats 1&2",ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001827,1156,Gipsy Hill 68,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD003709,1157,Riggindale Road 38 Flats 1-3,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001829,1158,Alexandra Drive 49,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001830,1159,Northanger Road 7 7a 7b & 7c,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001831,1160,Gipsy Hill 87,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001832,1161,Barrow Road 12,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001834,1162,Thurlow Park Road 106 A & B,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001835,1163,Tankerville Road 4,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001836,1164,Riggindale Road 68,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001839,1165,Sunnyhill Road 144,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001840,1166,Sunnyhill Road 154,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD001841,1167,Wolfington Road 62,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001843,1168,Alexandra Drive 54,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001844,1169,Alexandra Drive 50 1 & 2,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001845,1170,Auckland Hill 22,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001850,1171,Camden Hill Road 26a&B,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD001852,1172,Alexandra Drive 5 Flats 1 2 & 3,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001854,1173,Knights Hill 135-137,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001855,1174,Knights Hill 139 Flats A & B,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001856,1175,Knights Hill 141 Flats A & B,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD003614,1176,Knights Hill 145 Flat A & B,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD001858,1177,Gipsy Road 211,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001859,1178,Gipsy Road 217 Flat 1&2,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001860,1179,Gipsy Road 11,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001861,1180,Gipsy Road 13 Flats 1-3,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001862,1181,St Gothard Road 47 1-3,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001863,1182,St Gothard Road 49 Flats 1 2&3,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001864,1183,Knights Hill 151 Flat A & B,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD001865,1184,Gipsy Road 215 Flat 1&2,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD001867,1185,Ellison Road 50,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001869,1186,Streatham Hill 73-87,EA069,EA069,156,Council code match
+BD001871,1187,Kempshott Road 86,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD001872,1188,Deronda Road 9,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001873,1189,Deronda Road 29,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001874,1190,Holmewood Gardens 49,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD003856,1191,Norwood Road 98 (Flats 1-3),ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001750,1192,Norwood Road 94-96,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001875,1193,Norwood Road 100,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001876,1194,Norwood Road 122,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001877,1195,Norwood Road 237,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001878,1196,Tulse Hill 178 Flats 1&2,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD001879,1197,Hope Park 77-117,EA058,EA058,153,Council code match
+BD001880,1198,Howard Road 51-85 Odd,EA058,EA058,153,Council code match
+BD001881,1199,Hope Park 74-108 [Even],EA058,EA058,153,Council code match
+BD001882,1200,Amesbury Avenue 15 Flat 1&2,EA069,EA069,156,Council code match
+BD001884,1201,Amesbury Avenue 41 Flat 1&2,EA069,EA069,156,Council code match
+BD001885,1202,Amesbury Avenue 42-44,EA069,EA069,156,Council code match
+BD001886,1203,Amesbury Avenue 45 Flat 1&2,EA069,EA069,156,Council code match
+BD001888,1204,Amesbury Avenue 51 Flats 1 & 2,EA069,EA069,156,Council code match
+BD001889,1205,Amesbury Avenue 50-52,EA069,EA069,156,Council code match
+BD001891,1206,Amesbury Avenue 62-64,EA069,EA069,156,Council code match
+BD001892,1207,Amesbury Avenue 70-72,EA069,EA069,156,Council code match
+BD001893,1208,Amesbury Avenue 71 Flat 1&2,EA069,EA069,156,Council code match
+BD001895,1209,Amesbury Avenue 85 Flat 1&2,EA069,EA069,156,Council code match
+BD001896,1210,Amesbury Avenue 86-88,EA069,EA069,156,Council code match
+BD001897,1211,Amesbury Avenue 90-92,EA069,EA069,156,Council code match
+BD003928,1212,Amesbury Avenue (100-102),EA069,EA069,156,Council code match
+BD001898,1213,Amesbury Avenue 103 (Flat 1 & 2),EA069,EA069,156,Council code match
+BD001899,1214,Amesbury Avenue 106-108,EA069,EA069,156,Council code match
+BD001901,1215,Amesbury Avenue 117 Flat 1&2,EA069,EA069,156,Council code match
+BD001902,1216,Amesbury Avenue 118-120,EA069,EA069,156,Council code match
+BD001903,1217,Amesbury Avenue 126 & 128,EA069,EA069,156,Council code match
+BD001904,1218,Amesbury Avenue 137 Flats 1& 2,EA069,EA069,156,Council code match
+BD001905,1219,Amesbury Avenue 138-140,EA069,EA069,156,Council code match
+BD001906,1220,Amesbury Avenue 142-144,EA069,EA069,156,Council code match
+BD001907,1221,Amesbury Avenue 154-156,EA069,EA069,156,Council code match
+BD003340,1222,Amesbury Avenue 158-160,EA069,EA069,156,Council code match
+BD001908,1223,Amesbury Avenue 166 Flat 1&2,EA069,EA069,156,Council code match
+BD003342,1224,Amesbury Avenue 183-185,EA069,EA069,156,Council code match
+BD001911,1225,Amesbury Avenue 197 A&B,EA069,EA069,156,Council code match
+BD001912,1226,Amesbury Avenue 205a-217a Odd,EA069,EA069,156,Council code match
+BD001913,1227,Amesbury Avenue 256a-260a,EA069,EA069,156,Council code match
+BD001914,1228,Barcombe Avenue 7 Flats 1 & 2,EA069,EA069,156,Council code match
+BD003256,1229,Barcombe Avenue 13 Flats 1-2,EA069,EA069,156,Council code match
+BD001915,1230,Barcombe Avenue 57 Flats 1-2,EA069,EA069,156,Council code match
+BD001916,1231,Barcombe Avenue 61 Flats 1-2,EA069,EA069,156,Council code match
+BD001917,1232,Barcombe Avenue 69 Flats 1-2,EA069,EA069,156,Council code match
+BD001918,1233,Barcombe Avenue 72 1 & 2,EA069,EA069,156,Council code match
+BD001919,1234,Barcombe Avenue 92 Flats 1-2,EA069,EA069,156,Council code match
+BD001920,1235,Barcombe Avenue 102  1-2,EA069,EA069,156,Council code match
+BD001921,1236,Barcombe Avenue 109 1-2,EA069,EA069,156,Council code match
+BD001922,1237,Barcombe Avenue 116-118,EA069,EA069,156,Council code match
+BD001923,1238,Barcombe Avenue 117-119,EA069,EA069,156,Council code match
+BD001924,1239,Barcombe Avenue 120 & 122,EA069,EA069,156,Council code match
+BD001925,1240,Barcombe Avenue 121-123,EA069,EA069,156,Council code match
+BD001926,1241,Barcombe Avenue 125-127,EA069,EA069,156,Council code match
+BD001927,1242,Barcombe Avenue 124-126,EA069,EA069,156,Council code match
+BD001928,1243,Barcombe Avenue 128-130,EA069,EA069,156,Council code match
+BD001929,1244,Barcombe Avenue 129-131,EA069,EA069,156,Council code match
+BD001930,1245,Barcombe Avenue 132-134,EA069,EA069,156,Council code match
+BD001931,1246,Barcombe Avenue 133-135,EA069,EA069,156,Council code match
+BD001932,1247,Barcombe Avenue 136-138,EA069,EA069,156,Council code match
+BD001933,1248,Barcombe Avenue 137-139,EA069,EA069,156,Council code match
+BD001934,1249,Barcombe Avenue 140-142,EA069,EA069,156,Council code match
+BD001935,1250,Barcombe Avenue 141-143,EA069,EA069,156,Council code match
+BD001936,1251,Barcombe Avenue 144-146,EA069,EA069,156,Council code match
+BD001937,1252,Barcombe Avenue 145-147,EA069,EA069,156,Council code match
+BD003710,1253,Barcombe Avenue 149-151,EA069,EA069,156,Council code match
+BD001938,1254,Barcombe Avenue 152-154,EA069,EA069,156,Council code match
+BD001939,1255,Barcombe Avenue 156-158,EA069,EA069,156,Council code match
+BD001940,1256,Barcombe Avenue 157-159,EA069,EA069,156,Council code match
+BD001941,1257,Barcombe Avenue 160-162,EA069,EA069,156,Council code match
+BD001942,1258,Barcombe Avenue 167-169,EA069,EA069,156,Council code match
+BD003502,1259,Barcombe Avenue 168-170,EA069,EA069,156,Council code match
+BD001943,1260,Barcombe Avenue 171-173,EA069,EA069,156,Council code match
+BD001944,1261,Barcombe Avenue 172  1 & 2,EA069,EA069,156,Council code match
+BD001945,1262,Barcombe Avenue 175-177,EA069,EA069,156,Council code match
+BD001946,1263,Barcombe Avenue 183-185,EA069,EA069,156,Council code match
+BD001947,1264,Barcombe Avenue 187-189,EA069,EA069,156,Council code match
+BD001948,1265,Barcombe Avenue 191-193,EA069,EA069,156,Council code match
+BD001949,1266,Barcombe Avenue 195-197,EA069,EA069,156,Council code match
+BD001950,1267,Barcombe Avenue 203-205,EA069,EA069,156,Council code match
+BD001951,1268,Barcombe Avenue 207-209,EA069,EA069,156,Council code match
+BD001952,1269,Barcombe Avenue 211-213,EA069,EA069,156,Council code match
+BD001953,1270,Barcombe Avenue 216-218,EA069,EA069,156,Council code match
+BD001954,1271,Barcombe Avenue 215-217,EA069,EA069,156,Council code match
+BD001955,1272,Barcombe Avenue 219-221,EA069,EA069,156,Council code match
+BD001956,1273,Barcombe Avenue 223-225,EA069,EA069,156,Council code match
+BD001957,1274,Barcombe Avenue 227-229,EA069,EA069,156,Council code match
+BD001958,1275,Barcombe Avenue 232-234,EA069,EA069,156,Council code match
+BD001959,1276,Barcombe Avenue 231-233,EA069,EA069,156,Council code match
+BD001960,1277,Barcombe Avenue 235-237,EA069,EA069,156,Council code match
+BD003505,1278,Barcombe Avenue 238-240,EA069,EA069,156,Council code match
+BD001961,1279,Barcombe Avenue 239-241,EA069,EA069,156,Council code match
+BD001962,1280,Barcombe Avenue 243-245,EA069,EA069,156,Council code match
+BD001963,1281,Barcombe Avenue 244-246,EA069,EA069,156,Council code match
+BD001964,1282,Barcombe Avenue 251-253,EA069,EA069,156,Council code match
+BD001965,1283,Barcombe Avenue 252-254,EA069,EA069,156,Council code match
+BD001966,1284,Barcombe Avenue 255-257,EA069,EA069,156,Council code match
+BD001967,1285,Barcombe Avenue 256-258,EA069,EA069,156,Council code match
+BD001968,1286,Barcombe Avenue 259-261,EA069,EA069,156,Council code match
+BD001969,1287,Barcombe Avenue 272-274,EA069,EA069,156,Council code match
+BD001970,1288,Barcombe Avenue 276-278,EA069,EA069,156,Council code match
+BD001971,1289,Barcombe Avenue 90 Flats 1-2,EA069,EA069,156,Council code match
+BD001972,1290,Cricklade Avenue 35 A & B,EA069,EA069,156,Council code match
+BD003572,1291,Crickdale Avenue 39 (A & B),EA069,EA069,156,Council code match
+BD001974,1292,Cricklade Avenue 104 A-D,EA069,EA069,156,Council code match
+BD001975,1293,Cricklade Avenue 106 A-D,EA069,EA069,156,Council code match
+BD001976,1294,Cricklade Avenue 108 A-D,EA069,EA069,156,Council code match
+BD001977,1295,Cricklade Avenue 112 A-D,EA069,EA069,156,Council code match
+BD001978,1296,Cricklade Avenue 114 A-D,EA069,EA069,156,Council code match
+BD001979,1297,Cricklade Avenue 116 A-D,EA069,EA069,156,Council code match
+BD001980,1298,Cricklade Avenue 118 A-D,EA069,EA069,156,Council code match
+BD001981,1299,Downton Avenue 1&3,EA069,EA069,156,Council code match
+BD001982,1300,Downton Avenue 104 1-3,EA069,EA069,156,Council code match
+BD003915,1301,Faygate Road 1 & 3,EA069,EA069,156,Council code match
+BD001983,1302,Faygate Road 5 & 7,EA069,EA069,156,Council code match
+BD001984,1303,Hailsham Avenue 1-3,EA069,EA069,156,Council code match
+BD001985,1304,Hailsham Avenue 6-8,EA069,EA069,156,Council code match
+BD001986,1305,Hailsham Avenue 9 And 11,EA069,EA069,156,Council code match
+BD001989,1306,Hailsham Avenue 11a And 15,EA069,EA069,156,Council code match
+BD001987,1307,Hailsham Avenue 10-12,EA069,EA069,156,Council code match
+BD001988,1308,Hailsham Avenue 14-16,EA069,EA069,156,Council code match
+BD001990,1309,Hailsham Avenue 17-19,EA069,EA069,156,Council code match
+BD001991,1310,Hailsham Avenue 22-24,EA069,EA069,156,Council code match
+BD001992,1311,Hailsham Avenue 21-23,EA069,EA069,156,Council code match
+BD001993,1312,Hailsham Avenue 25-27,EA069,EA069,156,Council code match
+BD001994,1313,Hailsham Avenue 34-36,EA069,EA069,156,Council code match
+BD001995,1314,Hailsham Avenue 38-40,EA069,EA069,156,Council code match
+BD001996,1315,Hailsham Avenue 41-43,EA069,EA069,156,Council code match
+BD003272,1316,Hailsham Avenue 42-44,EA069,EA069,156,Council code match
+BD001997,1317,Hailsham Avenue 46-48,EA069,EA069,156,Council code match
+BD001998,1318,Hailsham Avenue 50-52,EA069,EA069,156,Council code match
+BD003274,1319,Hailsham Avenue 57-59,EA069,EA069,156,Council code match
+BD003575,1320,Hailsham Avenue 61-63,EA069,EA069,156,Council code match
+BD001999,1321,Hailsham Avenue 65-67,EA069,EA069,156,Council code match
+BD002000,1322,Hailsham Avenue 66-68,EA069,EA069,156,Council code match
+BD002001,1323,Hailsham Avenue 69-71,EA069,EA069,156,Council code match
+BD002002,1324,Hailsham Avenue 70-72,EA069,EA069,156,Council code match
+BD002003,1325,Hailsham Avenue 78-80,EA069,EA069,156,Council code match
+BD002004,1326,Hailsham Avenue 77-79,EA069,EA069,156,Council code match
+BD002005,1327,Hailsham Avenue 81-83,EA069,EA069,156,Council code match
+BD002006,1328,Hailsham Avenue 85-87,EA069,EA069,156,Council code match
+BD002007,1329,Hailsham Avenue 86-88,EA069,EA069,156,Council code match
+BD002008,1330,Hailsham Avenue 89-91,EA069,EA069,156,Council code match
+BD002009,1331,Hailsham Avenue 92,EA069,EA069,156,Council code match
+BD002011,1332,Hailsham Avenue 93-95,EA069,EA069,156,Council code match
+BD002010,1333,Hailsham Avenue 94 & 96,EA069,EA069,156,Council code match
+BD003553,1334,Hailsham  Avenue 97 & 99,EA069,EA069,156,Council code match
+BD002012,1335,Hailsham Avenue 98-100,EA069,EA069,156,Council code match
+BD002013,1336,Hailsham Avenue 102 & 104,EA069,EA069,156,Council code match
+BD002014,1337,Hailsham Avenue 106-108,EA069,EA069,156,Council code match
+BD002015,1338,Hailsham Avenue 110 & 112,EA069,EA069,156,Council code match
+BD002016,1339,Hailsham Avenue 118-120,EA069,EA069,156,Council code match
+BD002017,1340,Hailsham Avenue 122-124,EA069,EA069,156,Council code match
+BD002018,1341,Hailsham Avenue 126-128,EA069,EA069,156,Council code match
+BD002019,1342,Hailsham Avenue 134-136,EA069,EA069,156,Council code match
+BD002020,1343,Hailsham Avenue 138-140,EA069,EA069,156,Council code match
+BD002021,1344,Hailsham Avenue 142-144,EA069,EA069,156,Council code match
+BD003574,1345,Hailsham Avenue 158 - 160,EA069,EA069,156,Council code match
+BD002022,1346,Hailsham Avenue 162-164,EA069,EA069,156,Council code match
+BD002023,1347,Hailsham Avenue 166-168,EA069,EA069,156,Council code match
+BD002026,1348,Hillside Road 10-12,EA069,EA069,156,Council code match
+BD002027,1349,Hillside Road 18-20,EA069,EA069,156,Council code match
+BD002028,1350,Hillside Road 22 & 24,EA069,EA069,156,Council code match
+BD002029,1351,Hillside Road 32-34,EA069,EA069,156,Council code match
+BD002030,1352,Hillside Road 36-38,EA069,EA069,156,Council code match
+BD002031,1353,Hillside Road 40-42,EA069,EA069,156,Council code match
+BD002032,1354,Hillside Road 44-46,EA069,EA069,156,Council code match
+BD002033,1355,Hillside Road 52-54,EA069,EA069,156,Council code match
+BD002034,1356,Hillside Road 56-58,EA069,EA069,156,Council code match
+BD002035,1357,Hillside Road 76-78,EA069,EA069,156,Council code match
+BD002036,1358,Hillside Road 84-86,EA069,EA069,156,Council code match
+BD002037,1359,Hillside Road 88-90,EA069,EA069,156,Council code match
+BD002038,1360,Hillside Road 92-94,EA069,EA069,156,Council code match
+BD002039,1361,Hillside Road 96-98,EA069,EA069,156,Council code match
+BD003504,1362,Hillside Road 100-102,EA069,EA069,156,Council code match
+BD002041,1363,Keymer Road 6 & 8,EA069,EA069,156,Council code match
+BD002042,1364,Keymer Road 10 & 12,EA069,EA069,156,Council code match
+BD002043,1365,Keymer Road 14 & 16,EA069,EA069,156,Council code match
+BD002044,1366,Keymer Road 18 & 20,EA069,EA069,156,Council code match
+BD002045,1367,Keymer Road 26 & 28,EA069,EA069,156,Council code match
+BD002046,1368,Keymer Road 34 & 36,EA069,EA069,156,Council code match
+BD002047,1369,Keymer Road 46-48,EA069,EA069,156,Council code match
+BD003579,1370,Lydhurst Avenue 1 & 3,EA069,EA069,156,Council code match
+BD003592,1371,Lydhurst Avenue 2-8,EA069,EA069,156,Council code match
+BD002048,1372,Lydhurst Avenue 10-12,EA069,EA069,156,Council code match
+BD002049,1373,Lydhurst Avenue 13-15,EA069,EA069,156,Council code match
+BD002050,1374,Lydhurst Avenue 14-16,EA069,EA069,156,Council code match
+BD002051,1375,Lydhurst Avenue 17-19,EA069,EA069,156,Council code match
+BD002052,1376,Lydhurst Avenue 18-20,EA069,EA069,156,Council code match
+BD002053,1377,Lydhurst Avenue 22-24,EA069,EA069,156,Council code match
+BD002054,1378,Lydhurst Avenue 25&27,EA069,EA069,156,Council code match
+BD002055,1379,Lydhurst Avenue 29-31,EA069,EA069,156,Council code match
+BD003541,1380,Lydhurst Avenue 30&32,EA069,EA069,156,Council code match
+BD002056,1381,Lydhurst Avenue 41&43,EA069,EA069,156,Council code match
+BD002057,1382,Lydhurst Avenue 45&47,EA069,EA069,156,Council code match
+BD002058,1383,Lydhurst Avenue 49 & 51,EA069,EA069,156,Council code match
+BD002059,1384,Lydhurst Avenue 53-55,EA069,EA069,156,Council code match
+BD002060,1385,Lydhurst Avenue 57-59,EA069,EA069,156,Council code match
+BD002061,1386,Lydhurst Avenue 61-63,EA069,EA069,156,Council code match
+BD002062,1387,Lydhurst Avenue 65&67,EA069,EA069,156,Council code match
+BD002063,1388,Lydhurst Avenue 69-71,EA069,EA069,156,Council code match
+BD002064,1389,Lydhurst Avenue 73-75,EA069,EA069,156,Council code match
+BD002065,1390,Lydhurst Avenue 77-79,EA069,EA069,156,Council code match
+BD002066,1391,Lydhurst Avenue 89-91,EA069,EA069,156,Council code match
+BD002067,1392,Lydhurst Avenue 105-107,EA069,EA069,156,Council code match
+BD002068,1393,Lydhurst Avenue 113-115,EA069,EA069,156,Council code match
+BD002069,1394,Lydhurst Avenue 121-123,EA069,EA069,156,Council code match
+BD002070,1395,Mount Nod Road 35 & 36,EA069,EA069,156,Council code match
+BD002071,1396,Mount Nod Road 37 & 38,EA069,EA069,156,Council code match
+BD002072,1397,Mount Nod Road 39 & 40,EA069,EA069,156,Council code match
+BD002074,1398,Mount Nod Road 53-60,EA069,EA069,156,Council code match
+BD002075,1399,Streatham Hill 53 Flats 1-6,EA069,EA069,156,Council code match
+BD002076,1400,Streatham Hill 57-71 Odd,EA069,EA069,156,Council code match
+BD002078,1401,Streatham Hill 89-101 Odd,EA069,EA069,156,Council code match
+BD002079,1402,Streatham Hill 105-109,EA069,EA069,156,Council code match
+BD002080,1403,Barcombe Avenue 79	1&2,EA069,EA069,156,Council code match
+BD002081,1404,Barcombe Avenue 19-29,EA069,EA069,156,Council code match
+BD002082,1405,Barcombe Avenue 20-30,EA069,EA069,156,Council code match
+BD002083,1406,Barcombe Avenue 44 Flats 1-2,EA069,EA069,156,Council code match
+BD003523,1407,Amesbury Avenue 25 Flats 1 & 2,EA069,EA069,156,Council code match
+BD002084,1408,Amesbury Avenue 19 Flats 1 & 2,EA069,EA069,156,Council code match
+BD002085,1409,Barcombe Avenue 110  A & B,EA069,EA069,156,Council code match
+BD002086,1410,Amesbury Avenue 7 A & B,EA069,EA069,156,Council code match
+BD002174,1411,Farquhar Road 19a & 19b,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD002088,1412,Jasper Road 46,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD002089,1413,Belenoyd Court 1-19 Cons,EB008,EB008,159,Council code match
+BD002105,1414,Coburg Crescent 10-11,EA085,EA085,160,Council code match
+BD002122,1415,Coburg Crescent 130-139,EA085,EA085,160,Council code match
+BD002123,1416,Baly House 1-38,EA085,EA085,160,Council code match
+BD002124,1417,Bushell Close 1-26,EA085,EA085,160,Council code match
+BD002125,1418,Bushell Close 27-38,EA085,EA085,160,Council code match
+BD002126,1419,Bushell Close 39-52,EA085,EA085,160,Council code match
+BD003703,1420,Chalner House,EA085,EA085,160,Council code match
+BD002127,1421,Ducavel House 1 - 46,EA085,EA085,160,Council code match
+BD002128,1422,Despard House 1-30 Cons,EA085,EA085,160,Council code match
+BD002129,1423,Ponton House,EA085,EA085,160,Council code match
+BD002130,1424,Mountearl Gardens 1-11,EA110,EA110,162,Council code match
+BD002131,1425,Mountearl Gardens 13-59 O,EA110,EA110,162,Council code match
+BD002132,1426,Mountearl Gdns 61-91 Adare Walk 145-159,EA110,EA110,162,Council code match
+BD002133,1427,Mountearl Gardens 117-127 Odd,EA110,EA110,162,Council code match
+BD002134,1428,Mountearl Gardens 129-139,EA110,EA110,162,Council code match
+BD002135,1429,Mountearl Gardens 50-72,EA110,EA110,162,Council code match
+BD002136,1430,Mountearl Gardens 74-84 Even,EA110,EA110,162,Council code match
+BD002137,1431,Mountearl Gardens 86-108,EA110,EA110,162,Council code match
+BD002138,1432,Mountearl Gardens 110-120,EA110,EA110,162,Council code match
+BD002139,1433,Mountearl Gardens 122-144,EA110,EA110,162,Council code match
+BD002140,1434,Mountearl Gardens 158-168,EA110,EA110,162,Council code match
+BD002141,1435,Adare Walk 1-11 Odd,EA110,EA110,162,Council code match
+BD002142,1436,Adare Walk 13-35 Odd,EA110,EA110,162,Council code match
+BD002143,1437,Adare Walk 37-107 Odd,EA110,EA110,162,Council code match
+BD003919,1438,Adare Walk (65 -79),EA110,EA110,162,Council code match
+BD002144,1439,Adare Walk 109-119,EA110,EA110,162,Council code match
+BD002145,1440,Adare Walk 121-143,EA110,EA110,162,Council code match
+BD002146,1441,Adare Walk 145-155 Odd,EA110,EA110,162,Council code match
+BD002147,1442,Adare Walk 2-12,EA110,EA110,162,Council code match
+BD002148,1443,Adare Walk 14-48 Even,EA110,EA110,162,Council code match
+BD002150,1444,Adare Walk 50-60 Even,EA110,EA110,162,Council code match
+BD002151,1445,Drew House 1-15,EA098,EA098,163,Council code match
+BD002152,1446,Bertrand House 1-6,EA098,EA098,163,Council code match
+BD002153,1447,Beauclerk House 1-30,EA098,EA098,163,Council code match
+BD002154,1448,Howland House 1 - 32,EA098,EA098,163,Council code match
+BD002155,1449,Sackville House,EA098,EA098,163,Council code match
+BD002156,1450,Raynald House 1-10,EA098,EA098,163,Council code match
+BD002157,1451,Thurlow House,EA098,EA098,163,Council code match
+BD002158,1452,Dowes House 1 - 20,EA098,EA098,163,Council code match
+BD002159,1453,Dunton House 1-30,EA098,EA098,163,Council code match
+BD002161,1454,Talcott Path 2-12,EA038,EA038,120,Council code match
+BD002165,1455,Talcott Path 14-24,EA038,EA038,120,Council code match
+BD002167,1456,Poullett House 1-24 Cons,EA038,EA038,120,Council code match
+BD002169,1457,Coppin House 1-18,EA038,EA038,120,Council code match
+BD002170,1458,Constantine House 1-3 & 10-15,EA038,EA038,120,Council code match
+BD003938,1459,Constantine House 4-6 & 16-21,EA038,EA038,120,Council code match
+BD002171,1460,Constantine House 7-9 & 22-27,EA038,EA038,120,Council code match
+BD002172,1461,Dutton House 1-24,EA038,EA038,120,Council code match
+BD002173,1462,Lloyd Court 1-14 Cons,EA131,EA131,104,Council code match
+BD003659,1463,Farquhar Road 17 Flats A&B,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD003612,1464,Farquhar Road 21 ,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD003568,1465,Farquhar Road 23a & 23b,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD002175,1466,Farquhar Road 31,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD002176,1467,Riggindale Road 4,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD002177,1468,Buckleigh Road 6,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD002178,1469,Danbrook Road 81 83,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD002180,1470,Chestnut Road 3 Flats 1-5,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD002181,1471,Auckland Hill 47-49,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD003569,1472,Farquhar Road 25 & 25a,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD002182,1473,Abercairn Road 123 A&B,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD002183,1474,Streatham Hill 40 A-C,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002184,1475,Danbrook Road 85-87,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD002185,1476,Bowlands Road 30-38a,EA015,EA015,164,Council code match
+BD002186,1477,Teignmouth Close 49-83,EB110,EB110,165,Council code match
+BD002187,1478,Gifford House 1 - 16,EA106,EA106,166,Council code match
+BD002188,1479,Saxon House 1-16,EA106,EA106,166,Council code match
+BD002189,1480,Haselrigge Road 23-37,EA015,EA015,164,Council code match
+BD002192,1481,Felmersham Close 9-10,EA015,EA015,164,Council code match
+BD002193,1482,Clapham Park Road 177-185,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002194,1483,Park Hill 55-61,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002195,1484,Park Hill 63-65,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD003866,1485,Park Hill 67-69,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002196,1486,Kings Avenue 26 Flats A-J,EB068,EB068,169,Council code match
+BD003778,1487,"Narbonne Avenue 40, Flat 1-4",ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002197,1488,Pepys House 1-17,EA083,EA083,170,Council code match
+BD002198,1489,Brady House 1-18,EA083,EA083,170,Council code match
+BD002199,1490,Langham House 1-24,EA083,EA083,170,Council code match
+BD002200,1491,Mantell House 1-15,EA083,EA083,170,Council code match
+BD002201,1492,Comins House 1-18,EA083,EA083,170,Council code match
+BD002202,1493,Mandeville House 1-48,EA083,EA083,170,Council code match
+BD002203,1494,Batten House 1-40,EA083,EA083,170,Council code match
+BD002204,1495,George Beare Lodge 1-12,EA083,EA083,170,Council code match
+BD002205,1496,Prestwich Terrace 13-16,EA083,EA083,170,Council code match
+BD002207,1497,Prestwich Terrace 21-24,EA083,EA083,170,Council code match
+BD002215,1498,Hewer House 1-32,EA083,EA083,170,Council code match
+BD002216,1499,Westbrook House 1-32,EA083,EA083,170,Council code match
+BD002217,1500,Grover House 1-24,EA083,EA083,170,Council code match
+BD002218,1501,Bourne House 1-56,EA083,EA083,170,Council code match
+BD002219,1502,Rathmell Drive 19-35,EA061,EA061,171,Council code match
+BD002221,1503,Rathmell Drive 30-46,EA061,EA061,171,Council code match
+BD002222,1504,Rathmell Drive 48-64,EA061,EA061,171,Council code match
+BD002223,1505,Rathmell Drive 66-82,EA061,EA061,171,Council code match
+BD002224,1506,Clarence Avenue 80 A-D & 82 A-E,EA061,EA061,171,Council code match
+BD002225,1507,Saxby Road 1-23,EA099,EA099,172,Council code match
+BD003663,1508,Saxby Road 35-37,EA099,EA099,172,Council code match
+BD002226,1509,Saxby Road 41-51,EA099,EA099,172,Council code match
+BD002228,1510,Saxby Road 67-69,EA099,EA099,172,Council code match
+BD002229,1511,Saxby Road 77-79,EA099,EA099,172,Council code match
+BD002230,1512,Saxby Road 8-30 Even,EA099,EA099,172,Council code match
+BD002231,1513,Lyham Road 214-224,EA099,EA099,172,Council code match
+BD002232,1514,Lyham Road 226-236,EA099,EA099,172,Council code match
+BD002235,1515,Barry Court 1-12,EB007,EB007,173,Council code match
+BD002236,1516,Lessar Court 1-6,EB074,EB074,174,Council code match
+BD002237,1517,Lessar Court 7-12,EB074,EB074,174,Council code match
+BD002238,1518,Lessar Court 13-18,EB074,EB074,174,Council code match
+BD002239,1519,Lessar Court 19-24,EB074,EB074,174,Council code match
+BD002240,1520,Cautley Avenue 20 Flats 1-6,EB021,EB021,175,Council code match
+BD002241,1521,Cautley Avenue 22 Flats 1-3,EB021,EB021,175,Council code match
+BD002242,1522,Cautley Avenue 24 Flats 1-6,EB021,EB021,175,Council code match
+BD002243,1523,Argyll Court 1-18,EB003,EB003,176,Council code match
+BD002244,1524,Agnes House 1-8,EA012,EA012,177,Council code match
+BD002245,1525,Beatrice House 1-24,EA012,EA012,177,Council code match
+BD002246,1526,Clare House 1-6,EA012,EA012,177,Council code match
+BD002247,1527,Diana House 1-24,EA012,EA012,177,Council code match
+BD002248,1528,Evelyn House 1-24,EA012,EA012,177,Council code match
+BD002249,1529,Florence House 1-12,EA012,EA012,177,Council code match
+BD002250,1530,Sudbourne Road 83,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002251,1531,Clowes House 1-24,EA101,EA101,179,Council code match
+BD002252,1532,Damorie House 1-6,EA101,EA101,179,Council code match
+BD002253,1533,Gye House 1-16,EA101,EA101,179,Council code match
+BD002254,1534,Morris House 1-16,EA101,EA101,179,Council code match
+BD002255,1535,Storace House 1-16,EA101,EA101,179,Council code match
+BD002256,1536,Stuart House 1-16,EA101,EA101,179,Council code match
+BD002257,1537,Thomas House 1-16,EA101,EA101,179,Council code match
+BD002258,1538,Marie Lloyd Court 1-24,EA017,EA017,180,Council code match
+BD002259,1539,George Lashwood Court 1-16,EA017,EA017,180,Council code match
+BD002260,1540,Neilson Terry Court 1-17,EA017,EA017,180,Council code match
+BD002261,1541,Daisy Dormer Court 1-6,EA017,EA017,180,Council code match
+BD002262,1542,Daisy Dormer Court 7-24,EA017,EA017,180,Council code match
+BD002275,1543,Conway House 1-15,EB036,EB036,181,Council code match
+BD002276,1544,Patio Close 1-2,EA032,EA032,182,Council code match
+BD002277,1545,Patio Close 3-4,EA032,EA032,182,Council code match
+BD002278,1546,Patio Close 5-6,EA032,EA032,182,Council code match
+BD003854,1547,Patio Close 10-16 Even,EA032,EA032,182,Council code match
+BD002279,1548,Patio Close 13-14,EA032,EA032,182,Council code match
+BD002280,1549,Patio Close 17-18,EA032,EA032,182,Council code match
+BD002281,1550,Patio Close 23-24,EA032,EA032,182,Council code match
+BD002282,1551,Patio Close 27-28,EA032,EA032,182,Council code match
+BD002283,1552,Patio Close 29-30,EA032,EA032,182,Council code match
+BD002284,1553,Barnsbury House 1-52,EA032,EA032,182,Council code match
+BD002285,1554,Belgravia House 1-60,EA032,EA032,182,Council code match
+BD002286,1555,Bloomsbury House 1-44,EA032,EA032,182,Council code match
+BD002287,1556,Bedford House 1-60,EA101,EA101,179,Council code match
+BD002347,1557,Clarence Avenue 14 A&B,EA032,EA032,182,Council code match
+BD002357,1558,Britannia Close 19-25,EA015,EA015,164,Council code match
+BD002358,1559,Britannia Close 26-31,EA015,EA015,164,Council code match
+BD002362,1560,Britannia Close 38-40,EA015,EA015,164,Council code match
+BD002363,1561,Clapham Crescent 1-17,EA015,EA015,164,Council code match
+BD002364,1562,Clapham Park Road 191-205,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002366,1563,Felmersham Close 14-17,EA015,EA015,164,Council code match
+BD002367,1564,Felmersham Close 20-22,EA015,EA015,164,Council code match
+BD002371,1565,Haselrigge Road 63-71,EA015,EA015,164,Council code match
+BD002372,1566,Rigge Place 1-8,EA015,EA015,164,Council code match
+BD002374,1567,Rigge Place 23-30,EA015,EA015,164,Council code match
+BD002375,1568,Wrights Green 4-6,EA015,EA015,164,Council code match
+BD002377,1569,Wright Green 9-11,EA015,EA015,164,Council code match
+BD002378,1570,Wrights Green 16-18,EA015,EA015,164,Council code match
+BD002380,1571,Wrights Green 28-41,EA015,EA015,164,Council code match
+BD002381,1572,Magnolia Place 1-6,EB078,EB078,184,Council code match
+BD002383,1573,Brixton Hill 110,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002386,1574,Bedford Road 102-106,EA015,EA015,164,Council code match
+BD002387,1575,Bedford Road 128-170,EA015,EA015,164,Council code match
+BD002392,1576,Clapham Park Road 58-68,EA021,EA021,185,Council code match
+BD002393,1577,Park Court 1-21,EB089,EB089,186,Council code match
+BD002394,1578,Carfax Place 1-12 & 32-54 Clapham Pk Rd,EA021,EA021,185,Council code match
+BD002395,1579,Carfax Place 13-28,EA021,EA021,185,Council code match
+BD002396,1580,Oaklands Place 11-14,EA021,EA021,185,Council code match
+BD002398,1581,Lyham Road 94-96,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002399,1582,Bowater Close 6-8,EB013,EB013,187,Council code match
+BD002400,1583,Bowater Close 22-24,EB013,EB013,187,Council code match
+BD002401,1584,Bowater Close 26&28,EB013,EB013,187,Council code match
+BD002402,1585,Bowater Close 38&40,EB013,EB013,187,Council code match
+BD003582,1586,Bowater Close 50&52.,EB013,EB013,187,Council code match
+BD002403,1587,Loats Road 9-11 Odd,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002404,1588,Loats Road 17-19,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002405,1589,Loats Road 21-23,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002406,1590,Loats Road 25-27,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002407,1591,Loats Road 29-31,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002408,1592,Loats Road 33-35,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002409,1593,Loats Road 37-55 Odd,EB013,EB013,187,Council code match
+BD002410,1594,Lyham Road 24-34,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002411,1595,Lyham Road 28 A & B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002413,1596,Loats Road 16-18,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002414,1597,Loats Road 20-22,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003570,1598,Hazelbourne Road 51 Flat 1 And 2,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002431,1599,Trouville Road 11-12,ENCS8,EX01,189,Existing street-property mapping; estate costs zero
+BD002432,1600,Bonneville Gardens 118-120,EA013,EA013,193,Council code match
+BD002433,1601,Weir Road 46-48,ENCS8,EX01,189,Existing street-property mapping; estate costs zero
+BD002434,1602,Elms Road 8,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002435,1603,Elms Road 10 Flats 1-8,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002439,1604,Ascot Court 1-29,EB004,EB004,192,Council code match
+BD002443,1605,Deauville Mansions 1-32,EA013,EA013,193,Council code match
+BD002444,1606,Deauville Court 1-40,EA013,EA013,193,Council code match
+BD002445,1607,Bonneville Gardens 22-32,EA013,EA013,193,Council code match
+BD002446,1608,Bonneville Gardens 34-44,EA013,EA013,193,Council code match
+BD002447,1609,Bonneville Gardens 46-56,EA013,EA013,193,Council code match
+BD002448,1610,Bonneville Gardens 58-68,EA013,EA013,193,Council code match
+BD003556,1611,Abbeville Road 78 A & B,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002452,1612,Dumbarton Court 1-230,EA039,EA039,194,Council code match
+BD002453,1613,Lyham Road 311-313,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002456,1614,Lambert Road 35 1 2 & 3,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002457,1615,Lambert Road 37 A-C,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002460,1616,Horsford Road 61,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002461,1617,Sudbourne Road 32 Flats 1&2,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003751,1618,Sudbourne Road 77 1-3,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002462,1619,Sudbourne Road 79 1-3,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002463,1620,Acre Lane 62,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002464,1621,Acre Lane 63,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002466,1622,Ashmere Grove 22 (Flats 1 & 2),ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002472,1623,Ferndale Road 3 Flats A&B,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002476,1624,Salford Road 1,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002477,1625,Salford Road 50 Flats 1-4 & A,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002478,1626,Shandon Road 2+2a,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002480,1627,Lyham Road 299-301,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002485,1628,Killieser Avenue 21,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002486,1629," Telford Avenue, 43 Flats 1-4",ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002487,1630,Rodenhurst Road 74,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002489,1631,Hayter Road 5 Flats A B C & D,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002490,1632,Telford Avenue 66,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002493,1633,Caldervale Road 34 Flats 1&2,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002495,1634,Clapham Common South Side (96),ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002496,1635,Cavendish Road 9,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002497,1636,Rodenhurst Road 110-112,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002498,1637,Leppoc Road 51,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002499,1638,Thornton Avenue 45,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002501,1639,Salford Road 52 Flats 1 2 & 3,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002502,1640,Hydethorpe Road 151 Flat 1&2,EA114,EA114,204,Council code match
+BD002504,1641,Crescent Lane 1,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD003480,1642,Narbonne Avenue 137,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002507,1643,Englewood Road 41 Flats 1 & 2,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002508,1644,Lambert Road 7,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD0003589,1645,Brixton Hill 134 (A-D),ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002511,1646,Hayter Road 1 Flat 1-4,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002513,1647,Englewood Road 84 Flats 1-4,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002514,1648,Hayter Road 52,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002515,1649,Cavendish Road 5 Flats 1-3,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD003529,1650,Hayter Road 30 A-B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002518,1651,Acre Lane 68 Flats 1-4,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002519,1652,Kirkstall Road 21,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002521,1653,Killieser Avenue 56,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002525,1654,Hayter Road 37 A-B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002526,1655,Tremadoc Road 7,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002430,1656,Hazelbourne Road 31 Flat 1 And 2,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002530,1657,Kenwyn Road 32,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002531,1658," Bedford Road 74, Flats A & B",ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002532,1659,Bedford Road 78 Flats Grn Fl 2nd Fl & A,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002533,1660,Bedford Road 76 Flats A B & Grd Fl,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002534,1661,Clapham Park Road 182 Flats 1 2&3,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002535,1662,Clapham Park Road 184 Flats 1 2&3,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002536,1663,Clapham Park Road 186 Flats 1 2&3,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002537,1664,Clapham Park Road 188 Flats 1 2&3,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002538,1665,Clapham Park Road 190 Flats 1 2&3,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002539,1666,Clapham Park Road 192 Flats 1 2&3,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002540,1667,Strathleven Road 25 Flats A&B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002542,1668,Bedford Road 88 88a 88b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002543,1669,Foster Court 1 - 8,EB048,EB048,196,Council code match
+BD002544,1670,Clapham Park Road 194 Flats 1-5,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002545,1671,Bedford Road 84 84a 84b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002546,1672,Bedford Road 111 Flats 1&2,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002549,1673,Bedford Road 119 Flats 1 & 2,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002550,1674,Tierney Road 2,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002551,1675,Park Hill 79-81,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002552,1676,Kings Avenue 89 Flats 1-8,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002553,1677,Bedford Road 96 96a 96b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002554,1678,Bedford Road 92 92a 92b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD003674,1679,Bedford Road 94,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002555,1680,Cato Road 26 26a 26b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002587,1681,Killieser Avenue 43,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002588,1682,Killieser Avenue 31,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD002589,1683,Cato Road 4 4a 4b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002590,1684,Cato Road 6 6a 6b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002591,1685,Cato Road 8 8a 8b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002592,1686,Cato Road 10 10a 10b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002594,1687,Cato Road 14 14a 14b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002595,1688,Cato Road 16 16a 16b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002596,1689,Cato Road 22 22a 22b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002597,1690,Cato Road 24 24a 24b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002598,1691,Cato Road 30 30a 30b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002599,1692,Cato Road 1 1a 1b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002600,1693,Cato Road 3 3a 3b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002601,1694,Cato Road 5 5a 5b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002602,1695,Cato Road 7 7a 7b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002603,1696,Cato Road 9 9a 9b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002604,1697,Cato Road 11 11a 11b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002605,1698,Cato Road 13 13a 13b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002606,1699,Cato Road 15 15a 15b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002607,1700,Cato Road 19 19a 19b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002608,1701,Cato Road 21 21a 21b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002609,1702,Cato Road 23 23a 23b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002610,1703,Cato Road 25 25a 25b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002611,1704,Cato Road 27 27a 27b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002612,1705,Cato Road 29 29a 29b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002613,1706,Cato Road 31 31a 31b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002614,1707,Cato Road 33 33a 33b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002615,1708,Cato Road 35 35a 35b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002616,1709,Cato Road 41 41a 41b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002617,1710,Cato Road 43 43a 43b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002618,1711,Cato Road 45 45a 45b,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD002619,1712,Arlington Lodge 1-12 14-112 114-124,EA004,EA004,197,Council code match
+BD002620,1713,Kingscroft 37-42,EB069,EB069,198,Council code match
+BD002621,1714,Kingscroft 43-50,EB069,EB069,198,Council code match
+BD002622,1715,Dalbury House 1-27 Incl 2a,EA041,EA041,199,Council code match
+BD002623,1716,Chalbury House 1-20,EA041,EA041,199,Council code match
+BD002624,1717,Fosbury House 1-22,EA041,EA041,199,Council code match
+BD002625,1718,Glasbury House 1-23,EA041,EA041,199,Council code match
+BD002626,1719,Exbury House 1-37,EA041,EA041,199,Council code match
+BD002628,1720,Sandmere Road 53 Flats 1&2,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD003613,1721,Kings Avenue 38  Flats A-D,ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002629,1722,Shandon Road 29 (29 & Flat A),ENCS7,EX01,168,Existing street-property mapping; estate costs zero
+BD002708,1723,Vaughan House 1-34 37-65,EA089,EA089,200,Council code match
+BD002709,1724,Bronte House 66-108,EA089,EA089,200,Council code match
+BD002710,1725,Keats House 109-128 Cons,EA089,EA089,200,Council code match
+BD002711,1726,Sertima House 129-159 Cons,EA089,EA089,200,Council code match
+BD002712,1727,Pennell House 160-190 Cons,EA089,EA089,200,Council code match
+BD002713,1728,Nash House 191-210,EA089,EA089,200,Council code match
+BD002714,1729,Lear House 211-234 Cons,EA089,EA089,200,Council code match
+BD002715,1730,Hardy House 235-281 Cons,EA089,EA089,200,Council code match
+BD002716,1731,Blackwell House 1-23,EA084,EA084,201,Council code match
+BD002717,1732,Couchman House 1-31,EA084,EA084,201,Council code match
+BD002718,1733,Gorham House 1-16,EA084,EA084,201,Council code match
+BD002719,1734,Hawkesworth House 1-38,EA084,EA084,201,Council code match
+BD002720,1735,Normanton House 1-16 Cons,EA084,EA084,201,Council code match
+BD002721,1736,Parrington House 1-18,EA084,EA084,201,Council code match
+BD003483,1737,Rodenhurst Road 200-226 Evens,EA084,EA084,201,Council code match
+BD002722,1738,Savill House 1-18,EA084,EA084,201,Council code match
+BD002723,1739,Selby House 1-16,EA084,EA084,201,Council code match
+BD002724,1740,Valentine House 1-31,EA084,EA084,201,Council code match
+BD002725,1741,Ingle House 1-25,EA100,EA100,202,Council code match
+BD002726,1742,Macgregor House 1-25,EA100,EA100,202,Council code match
+BD002727,1743,Sinclair House 1-20,EA100,EA100,202,Council code match
+BD002728,1744,Cubitt House 1-113,EA084,EA084,201,Council code match
+BD002729,1745,Eastman House 1-54,EA084,EA084,201,Council code match
+BD002730,1746,Dan Bryant House 1-30,EA121,EA121,203,Council code match
+BD002731,1747,Glanville House 1-10,EA121,EA121,203,Council code match
+BD002732,1748,Jewell House 1-10 Cons,EA121,EA121,203,Council code match
+BD002733,1749,Olding House 1-20 Cons,EA121,EA121,203,Council code match
+BD002734,1750,Quennel House 1-20 Cons,EA121,EA121,203,Council code match
+BD002735,1751,Hydethorpe Road 200-262,EA114,EA114,204,Council code match
+BD002736,1752,Thornton Gardens 1-47 Odd,EA114,EA114,204,Council code match
+BD002737,1753,Thornton Gardens 49-83,EA114,EA114,204,Council code match
+BD002738,1754,Thornton Road 26-56 Even,EA114,EA114,204,Council code match
+BD002739,1755,Byrne House 1-28,EA108,EA108,205,Council code match
+BD002740,1756,Camsey House 1-28,EA108,EA108,205,Council code match
+BD002741,1757,Crownstone Road 2-32 Evens,EA108,EA108,205,Council code match
+BD002451,1758,Crownstone Road 1-107 Odds,EA108,EA108,205,Council code match
+BD002742,1759,Crownstone Road 109-141,EA108,EA108,205,Council code match
+BD002743,1760,Dray Gardens 1-18,EA108,EA108,205,Council code match
+BD002744,1761,Farnfield House 1-28,EA108,EA108,205,Council code match
+BD002746,1762,Mannering House 1-16,EA108,EA108,205,Council code match
+BD002747,1763,Rainsford House 1-28,EA108,EA108,205,Council code match
+BD002749,1764,St Matthews Road 7-97 Odds,EA108,EA108,205,Council code match
+BD002750,1765,Springett House 1-48 Cons,EA108,EA108,205,Council code match
+BD002751,1766,Waldron House 1-16,EA108,EA108,205,Council code match
+BD002752,1767,Renton Close 1-33,EA091,EA091,206,Council code match
+BD002753,1768,Renton Close 34-43,EA091,EA091,206,Council code match
+BD002754,1769,Renton Close 44-53,EA091,EA091,206,Council code match
+BD002755,1770,Renton Close 54-63,EA091,EA091,206,Council code match
+BD002756,1771,Branksome Road 7a-C,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002757,1772,Bonham Road 56 A & B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002758,1773,Bonham Road 64 64a & 64b,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002759,1774,Hayter Road 15,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002760,1775,Haycroft Road 9,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002761,1776,Haycroft Road 23,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002762,1777,Haycroft Road 10,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002763,1778,Lambert Road 81-83,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002764,1779,Lambert Road 14 14a & 14b,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002765,1780,Lambert Road 39 Flats A-C,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002766,1781,Lambert Road 41 A-E,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002768,1782,Trent Road 46,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002769,1783,Trent Road 39 Flats A & B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002770,1784,Bonham Road 74 A & B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003470,1785,Branksome Road 1a & 1b,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002772,1786,Bonham Road 12 & 12a,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002773,1787,Hayter Road 84-86,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002776,1788,Hayter Road 26,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003676,1789,Winterwell Rod 12,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002767,1790,Balcombe House 1-30,EA030,EA030,207,Council code match
+BD002777,1791,Charlwood House 1 - 16,EA030,EA030,207,Council code match
+BD002778,1792,Chipstead House 1-14,EA031,EA031,208,Council code match
+BD002779,1793,Coulsdon House 1-9,EA031,EA031,208,Council code match
+BD002780,1794,Earlswood Hse (1-18),EA030,EA030,207,Council code match
+BD002781,1795,Hartswood House 1-16,EA030,EA030,207,Council code match
+BD002782,1796,Staplefield Close 1-22 Cons,EA031,EA031,208,Council code match
+BD002783,1797,Staplefield Close 23-52 Cons,EA031,EA031,208,Council code match
+BD002784,1798,Staplefield Close 53-73 Incl 53a,EA031,EA031,208,Council code match
+BD002787,1799,Wray House 1-21 Cons,EA030,EA030,207,Council code match
+BD002789,1800,Weir House 1-12,EA121,EA121,203,Council code match
+BD002790,1801,West House 1-23 Cons,EA121,EA121,203,Council code match
+BD002791,1802,Anfield Close 1-39,EA121,EA121,203,Council code match
+BD002792,1803,Winslade Road 17,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002799,1804,Kildoran Road 14 Flats A&B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003479,1805,Lambert Road 60 & 62,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002800,1806,Sudbourne Road 47-47a,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002801,1807,Winslade Road 28,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD002802,1808,Colwyn House 1-70,EA016,EA016,209,Council code match
+BD002803,1809,Sidford House 1-38,EA016,EA016,209,Council code match
+BD002804,1810,Derby House 1-18,EA026,EA026,210,Council code match
+BD002805,1811,Minton House 1-17,EA026,EA026,210,Council code match
+BD002806,1812,Wedgwood House 1-181,EA026,EA026,210,Council code match
+BD002807,1813,Worcester House 1-16 Cons,EA026,EA026,210,Council code match
+BD002810,1814,Landulph House 1-18,EA062,EA062,211,Council code match
+BD002811,1815,Liskeard House 1-18,EA062,EA062,211,Council code match
+BD002812,1816,Penmayne House 1-18,EA062,EA062,211,Council code match
+BD002813,1817,Trematon House 1-18,EA062,EA062,211,Council code match
+BD002814,1818,Arne House 1-87,EA117,EA117,212,Council code match
+BD002815,1819,Arrowsmith House 1-80,EA117,EA117,212,Council code match
+BD002816,1820,Baddeley House 1-37,EA117,EA117,212,Council code match
+BD002817,1821,Dunmow House 1-15,EA117,EA117,212,Council code match
+BD002818,1822,Jameson House 1-25,EA117,EA117,212,Council code match
+BD002819,1823,Kennedy House 1-25,EA117,EA117,212,Council code match
+BD002820,1824,Malmsey House 1-84,EA117,EA117,212,Council code match
+BD002821,1825,Mountain House 1-66,EA117,EA117,212,Council code match
+BD002822,1826,Newburn House 1-20,EA117,EA117,212,Council code match
+BD002823,1827,Pella House 1-46,EA117,EA117,212,Council code match
+BD002824,1828,Sancroft House 1-25,EA117,EA117,212,Council code match
+BD002825,1829,Eustace House 1-24 & 13a,EA124,EA124,213,Council code match
+BD002826,1830,Whitgift House 1-24 & 11a,EA124,EA124,213,Council code match
+BD002827,1831,Davenport House 1-17,EA026,EA026,210,Council code match
+BD002828,1832,Coalport House 1 - 21,EA026,EA026,210,Council code match
+BD002829,1833,Sullivan House 1-26 & 4a,EA009,EA009,214,Council code match
+BD002830,1834,Deacon House 1-26,EA009,EA009,214,Council code match
+BD002831,1835,Edward House 1-20,EA117,EA117,212,Council code match
+BD002833,1836,Briant House 1-24,EA016,EA016,209,Council code match
+BD002834,1837,Astbury House 1-24,EA026,EA026,210,Council code match
+BD002835,1838,Bristol House 1-20,EA026,EA026,210,Council code match
+BD002836,1839,Caughley House 1-20,EA026,EA026,210,Council code match
+BD002837,1840,Copeland House 1-29,EA026,EA026,210,Council code match
+BD002838,1841,Doulton House 1-20,EA026,EA026,210,Council code match
+BD002839,1842,Dresden House 1 3-12 Cons,EA026,EA026,210,Council code match
+BD002840,1843,Ferrybridge House 1-30,EA026,EA026,210,Council code match
+BD002841,1844,Longton House 1-16,EA026,EA026,210,Council code match
+BD002842,1845,Poole House 1-32,EA026,EA026,210,Council code match
+BD002843,1846,Spode House 1-15,EA026,EA026,210,Council code match
+BD002844,1847,Aveline Street 1-23 Odd,EA117,EA117,212,Council code match
+BD002845,1848,Aveline Street 4-50 Even,EA117,EA117,212,Council code match
+BD002847,1849,Braham House 1-40,EA117,EA117,212,Council code match
+BD002848,1850,Brangton Road 2-24,EA117,EA117,212,Council code match
+BD002849,1851,Coverley Point 1-72,EA117,EA117,212,Council code match
+BD002850,1852,Darley House 1-36,EA117,EA117,212,Council code match
+BD002851,1853,Dolland House 1-60,EA117,EA117,212,Council code match
+BD002852,1854,Duffell House 1-43,EA117,EA117,212,Council code match
+BD002853,1855,Grover House 1-40,EA117,EA117,212,Council code match
+BD002854,1856,Haymans Point 1-72,EA117,EA117,212,Council code match
+BD002855,1857,Leary House 1-40,EA117,EA117,212,Council code match
+BD002856,1858,Sedley House 1-26,EA117,EA117,212,Council code match
+BD002857,1859,Simpson House 1-40,EA117,EA117,212,Council code match
+BD002858,1860,Vernon House 1-20,EA117,EA117,212,Council code match
+BD002859,1861,Waylett House 1-43,EA117,EA117,212,Council code match
+BD002860,1862,Gabriel House 1-30,EA124,EA124,213,Council code match
+BD002869,1863,Broadgates Court 1-15,EB014,EB014,215,Council code match
+BD002870,1864,Fitzalan Street 79-88a,EB046,EB046,216,Council code match
+BD002871,1865,Culpepper Court 1-30,EB116,EB116,217,Council code match
+BD002872,1866,Crewdson Road 33-47 33a-47a,EB039,EB039,218,Council code match
+BD002873,1867,Rita Road 8-12 Even 10a 1,ENCS1,EX01,219,Existing street-property mapping; estate costs zero
+BD002874,1868,Rita Road 23-33,EB093,EB093,220,Council code match
+BD002875,1869,South Island Place 32-54,EB103,EB103,222,Council code match
+BD002876,1870,Apollo Court 1-12,EA019SV,EA019,223,Approved estate code alias
+BD002877,1871,Argos Court 1-18,EA019SV,EA019,223,Approved estate code alias
+BD002878,1872,Cadmus Court 1-12,EA019SV,EA019,223,Approved estate code alias
+BD002879,1873,Creon Court 1-10,EA019SV,EA019,223,Approved estate code alias
+BD002880,1874,Hector Court 1-10,EA019SV,EA019,223,Approved estate code alias
+BD002881,1875,Hermes Court 1-15,EA019SV,EA019,223,Approved estate code alias
+BD002882,1876,Jason Court 1-12,EA019SV,EA019,223,Approved estate code alias
+BD002883,1877,Juno Court 1-15,EA019SV,EA019,223,Approved estate code alias
+BD002884,1878,Jupiter Court 1-18,EA019SV,EA019,223,Approved estate code alias
+BD002885,1879,Latona Court 1-6,EA019SV,EA019,223,Approved estate code alias
+BD002886,1880,Leda Court 1-19,EA019SV,EA019,223,Approved estate code alias
+BD002887,1881,Mercury Court 1-11,EA019SV,EA019,223,Approved estate code alias
+BD002888,1882,Adrian House 1-16,EA130,EA130,224,Council code match
+BD002889,1883,Basil House 1-16,EA130,EA130,224,Council code match
+BD002890,1884,Conrad House 1-16,EA130,EA130,224,Council code match
+BD002891,1885,David House 1-16,EA130,EA130,224,Council code match
+BD002892,1886,Edgar House 1-16,EA130,EA130,224,Council code match
+BD002893,1887,Frank House 1-16,EA130,EA130,224,Council code match
+BD002894,1888,Gilbert House 1-16,EA130,EA130,224,Council code match
+BD002895,1889,Henry House 1-18,EA130,EA130,224,Council code match
+BD002896,1890,James House 1-8,EA130,EA130,224,Council code match
+BD002897,1891,Martin House 1-24,EA130,EA130,224,Council code match
+BD002898,1892,Norman House 1-24,EA130,EA130,224,Council code match
+BD002899,1893,Oliver House 1-24,EA130,EA130,224,Council code match
+BD002900,1894,Peter House 1-24,EA130,EA130,224,Council code match
+BD002901,1895,Quinton House 1-16,EA130,EA130,224,Council code match
+BD002916,1896,Fairford House 1 - 80,EA035,EA035,225,Council code match
+BD002917,1897,Ebenezer House 1-80,EA035,EA035,225,Council code match
+BD002918,1898,Hurley House 1-80,EA035,EA035,225,Council code match
+BD002921,1899,Lambeth Towers 1-35,EA066,EA066,227,Council code match
+BD002922,1900,Falmouth House 1-68,EA087,EA087,228,Council code match
+BD002924,1901,Penryn House 1-66,EA087,EA087,228,Council code match
+BD002925,1902,Tavy Street 2 & White Hart Street 10,EA087,EA087,228,Council code match
+BD002927,1903,Jessie Wood Court 1-8,EA019SV,EA019,223,Approved estate code alias
+BD002930,1904,Brough Close 2&3,EA076,EA076,229,Council code match
+BD002933,1905,Brough Close 10 & 11,EA076,EA076,229,Council code match
+BD002935,1906,Bishops House 1-26,EA076,EA076,229,Council code match
+BD002943,1907,Kings House 1-42,EA076,EA076,229,Council code match
+BD002947,1908,Knights House 1-6,EA076,EA076,229,Council code match
+BD002948,1909,Knights House 9-14,EA076,EA076,229,Council code match
+BD002950,1910,Knights House 17-22,EA076,EA076,229,Council code match
+BD002951,1911,Mawbey Street 14-28,EA076,EA076,229,Council code match
+BD002952,1912,Mawbey Street 36-52,EA076,EA076,229,Council code match
+BD002954,1913,Mawbey Street 78-88,EA076,EA076,229,Council code match
+BD002955,1914,Mawbey Street 90-106,EA076,EA076,229,Council code match
+BD002957,1915,Mawbey Street 114-128,EA076,EA076,229,Council code match
+BD002958,1916,Pickworth Close 1-9,EA076,EA076,229,Council code match
+BD002963,1917,Queens House 3-14,EA076,EA076,229,Council code match
+BD002972,1918,Wilcox Close 31-38,EA076,EA076,229,Council code match
+BD002973,1919,Wilcox Close 1-9,EA076,EA076,229,Council code match
+BD003840,1920,Wilcox Close (19-24),EA076,EA076,229,Council code match
+BD002983,1921,Harleyford Court 1-30,EB059,EB059,231,Council code match
+BD002984,1922,Harleyford Road 48 Flats 1&2,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD002985,1923,Vauxhall Grove 59,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD002988,1924,Kennington Road 185,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD002989,1925,Lambeth Road 148 Flats 1-4,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003660,1926,Lambeth Road 148 Flats 5&6,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD002990,1927,Lambeth Road 152 Flats 1-3,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD002991,1928,Monkton Street 69/71 Flat 1 2 3 4,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD002992,1929,Monkton Street 73/77,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD002994,1930,Oakden Street 6 Flat 1&2,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD002996,1931,Oakden Street 14 Flat 1&2,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003425,1932,Oakden Street 21 Flats 1-6,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD002997,1933,Oakden Street 31 Flat 1&2,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD002998,1934," Brook Drive, Gf 114 & 114a",ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003702,1935,Richborne Terrace 16,ENNL5,EX01,235,Existing street-property mapping; estate costs zero
+BD003000,1936,Fentiman Road 7 Flats 1 2&3,ENCS1,EX01,219,Existing street-property mapping; estate costs zero
+BD003001,1937,Fentiman Road 47 Flats 1 2 3&4,ENCS1,EX01,219,Existing street-property mapping; estate costs zero
+BD003002,1938,Fentiman Road 159,ENCS1,EX01,219,Existing street-property mapping; estate costs zero
+BD003003,1939,Crewdson Road 48 Flats 1-3,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003004,1940,Crewdson Road 55-57 Flats 1-6,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003005,1941,Rita Road 4-6,ENCS1,EX01,219,Existing street-property mapping; estate costs zero
+BD003006,1942,Rita Road 35-37,ENCS1,EX01,219,Existing street-property mapping; estate costs zero
+BD003007,1943,Rita Road 45 Flats 1-6,ENCS1,EX01,219,Existing street-property mapping; estate costs zero
+BD003008,1944,Kennington Lane 107-111a,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003009,1945,Clapham Road 15 Flats 1&2,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003010,1946,Clapham Road 23 Flats 1 2&3,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003011,1947,Clapham Road 25 Flats 1 2 & 3,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003012,1948,Clapham Road 35,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003013,1949,Clapham Road 17 Flats A 2&3,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003014,1950,Clapham Road 56 Flats 1 2&3,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003015,1951,Clapham Road 58 Flats 1 2&3,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003016,1952,Clapham Road 104 Flats 1&2,ENNL5,EX01,235,Existing street-property mapping; estate costs zero
+BD003017,1953,Kennington Lane 127 A-C,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003018,1954,Brook Drive 102 Flats 1 4 5&8,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003019,1955,"Flats 1 & 2, 45 Harleyford Road",ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003020,1956,Harleyford Road 47 Flats 1&2,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003021,1957,Harleyford Road 51 Flats 1&2,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003022,1958,Harleyford Road 55 Flats 1&2,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003023,1959,Brook Drive 76-82 Flats 1-9,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003024,1960,Kennington Lane 115 Flats A&B,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003025,1961,Kennington Lane 117 A & B,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003028,1962,Brook Drive 44-50 Flats 1-9,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003029,1963,Brook Drive 88 Flat 1 & 2,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003030,1964,"Brook Drive 60-66 Flt1-9 (Exl 5,6,7,9)",ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003031,1965," Brook Drive 62, Flats 6,7 & 9",ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003032,1966,Brook Drive 18 Flat A & B,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003033,1967,Brook Drive 90 Brook Drive Flats 1-3,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003034,1968,Brook Drive 52-58 Flats 1-9,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003035,1969,Brixton Road 98-106,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003037,1970,Brough Close 20 & South Lambeth Road 208,ENCS1,EX01,219,Existing street-property mapping; estate costs zero
+BD003511,1971,Brough Close 21 & South Lambeth Road 212,ENCS1,EX01,219,Existing street-property mapping; estate costs zero
+BD003039,1972,Brough Close 17 & South Lambeth Road 214,EA076,EA076,229,Council code match
+BD003041,1973,Brook Drive 20 Flat 1 & 2,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003042,1974,Brook Drive 22 G/F & First/Second Floor,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003043,1975,Brook Drive 120 Grd Floor Flat 2&3,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003044,1976,Arden House 1-35,EA009,EA009,214,Council code match
+BD003045,1977,Brook Drive 36 A-C,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003058,1978,Matheson Lang House 1-37,EA111,EA111,236,Council code match
+BD003059,1979," Greet House 1-55 & 28a, 37a",EA111,EA111,236,Council code match
+BD003060,1980,Santley House 1-115,EA111,EA111,236,Council code match
+BD003061,1981,Reeves House 1-16,EA111,EA111,236,Council code match
+BD003063,1982,Cole House 1-15,EA111,EA111,236,Council code match
+BD003064,1983,Davidge House 1-28,EA111,EA111,236,Council code match
+BD003062,1984,Munro House 1-4 6-80cons,EA111,EA111,236,Council code match
+BD003065,1985,Frazier Street 4-38 Even,EB049,EB049,237,Council code match
+BD003070,1986,Verwood House 1-12,EA102,EA102,238,Council code match
+BD003088,1987,Wimborne House ,EA102,EA102,238,Council code match
+BD003089,1988,Osimington House 1-26,EA102,EA102,238,Council code match
+BD003090,1989,Swanage House 1-28,EA102,EA102,238,Council code match
+BD003126,1990,Windmill House 1-34,EA128,EA128,239,Council code match
+BD003128,1991,Fitzalan Street 76 Flat 1-3,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003129,1992,Fitzalan Street 77 Flat 1-3,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003132,1993,Brittany Point 1-113,EA043,EA043,240,Council code match
+BD003134,1994,Elkington Point 1-88,EA043,EA043,240,Council code match
+BD003139,1995,Ward Point 1-98,EA043,EA043,240,Council code match
+BD003143,1996,Aquinas St 22 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003144,1997,Aquinas St 24 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003145,1998,Aquinas St 27 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003146,1999,Aquinas St 29 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003147,2000,Aquinas St 30 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003148,2001,Aquinas St 31 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003150,2002,Aquinas St 33 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003153,2003,Aquinas St 36 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003155,2004,Aquinas St 38 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003156,2005,Stamford Street 65 A-E,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003157,2006,Stamford Street 69 A-E,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003158,2007,Stamford Street 77 A-E,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003162,2008,Stamford Street 105 A-E,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003164,2009,Stamford Street 113 A B C D & E,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003165,2010,Stamford Street 115 A-E,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003533,2011,Stamford Street 119 A-E,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003166,2012,Stamford Street 121 A-E,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003168,2013,Aquinas St 23 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003176,2014,Aquinas St 26 A-C,ENNL1,EX01,234,Existing street-property mapping; estate costs zero
+BD003177,2015,Victoria House 1-52,EA118,EA118,241,Council code match
+BD003178,2016,Victoria Mansions 53-105,EA118,EA118,241,Council code match
+BD003199,2017,Climsland House 1-20,EB033,EB033,242,Council code match
+BD003201,2018,Frazier Street 23-33,EB049,EB049,237,Council code match
+BD003206,2019,Lambert Road 77&79,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003207,2020,Saltoun Road 2a,EB099,EB099,243,Council code match
+BD003211,2021,Cranmer Road 34-38 Even,EA056SV,EA056,58,Approved estate code alias
+BD003681,2022,Minerva Close 38-40,EA056SV,EA056,58,Approved estate code alias
+BD003216,2023,Frazier Street 9-19,EB049,EB049,237,Council code match
+BD003217,2024,Mount Villas 14a-14b,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD003218,2025,Mount Villas 18a-18c,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD003225,2026,Poynders Road 15 & 15a,ENCS8,EX01,189,Existing street-property mapping; estate costs zero
+BD003226,2027,Patio Close 11,EA032,EA032,182,Council code match
+BD003227,2028,Patio Close 15-16,EA032,EA032,182,Council code match
+BD003228,2029,Patio Close 19-20,EA032,EA032,182,Council code match
+BD003229,2030,Patio Close 21-22,EA032,EA032,182,Council code match
+BD003230,2031,Patio Close 25-26,EA032,EA032,182,Council code match
+BD004100,2032,28 Pinfold Road Flats 1&2,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD003233,2033,Northanger Road 21a&B,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003234,2034,Oakden Street 7 Flat 1&2,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003243,2035,Maytree Walk 9-10,EB081,EB081,125,Council code match
+BD003245,2036,Loughborough Road Flats 1-7 23-25,ENNL7,ENNL7,42,Council code match
+BD003246,2037,Leander Road 138,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD003248,2038,Barcombe Avenue 161-163,EA069,EA069,156,Council code match
+BD003249,2039,Barcombe Avenue 164-166,EA069,EA069,156,Council code match
+BD003250,2040,Barcombe Avenue 198  A & B,EA069,EA069,156,Council code match
+BD003251,2041,Barcombe Avenue 200-202,EA069,EA069,156,Council code match
+BD003252,2042,Barcombe Avenue 204-206,EA069,EA069,156,Council code match
+BD003253,2043,Barcombe Avenue 224-226,EA069,EA069,156,Council code match
+BD003254,2044,Barcombe Avenue 247-249,EA069,EA069,156,Council code match
+BD003255,2045,Babington Road 43 45 47,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003257,2046,Barcombe Avenue 34 Flats 1-2,EA069,EA069,156,Council code match
+BD003258,2047,Amesbury Avenue 82-84,EA069,EA069,156,Council code match
+BD003259,2048,Amesbury Avenue 110-112,EA069,EA069,156,Council code match
+BD003260,2049,Amesbury Avenue 146-148,EA069,EA069,156,Council code match
+BD003261,2050,Akerman Road 6 A&B,ENNL7,ENNL7,42,Council code match
+BD003262,2051,Akerman Road 16 1&2,ENNL7,ENNL7,42,Council code match
+BD003265,2052,Carson Road 37,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD003266,2053,Bonham Road 32a & 32 Flat 2,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003267,2054,Brixton Road 101 A-D,ENHT1,EX01,72,Existing street-property mapping; estate costs zero
+BD003271,2055,Hailsham Avenue 2&4,EA069,EA069,156,Council code match
+BD003273,2056,Hailsham Avenue 53-55,EA069,EA069,156,Council code match
+BD003275,2057,Hailsham Avenue 58-60,EA069,EA069,156,Council code match
+BD003276,2058,Hailsham Avenue 73-75,EA069,EA069,156,Council code match
+BD003277,2059,Hailsham Avenue 130-132,EA069,EA069,156,Council code match
+BD003278,2060,Helix Gardens 4,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD003279,2061,Helston House 1-18,EA062,EA062,211,Council code match
+BD003280,2062,Heybridge Avenue 47,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003281,2063,Hillside Road 14-16,EA069,EA069,156,Council code match
+BD003291,2064,Clapham Manor Street 11 Flats 1&2,EA027,EA027,8,Council code match
+BD003292,2065,Clapham Manor Street 15 A & B,EA027,EA027,8,Council code match
+BD003293,2066,Clapham Manor Street 35 A&B,EA027,EA027,8,Council code match
+BD003294,2067,Knatchbull Road 87,ENNL7,ENNL7,42,Council code match
+BD003296,2068,Casewick Road 156!158,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD003298,2069,Deerbrook Road 21 (Flats A & B),ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD003299,2070,Halsmere Road 38-41,ENPA1,EX01,48,Existing street-property mapping; estate costs zero
+BD003319,2071,Estreham Road 44 45,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003320,2072,Estreham Road 58!59,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003323,2073,Furneaux Avenue 61&63,ENNO4,EX01,80,Existing street-property mapping; estate costs zero
+BD003324,2074,Gleneagle Road 122,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003325,2075,Gleneagle Road 123 Flat 1&2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003326,2076,Gleneldon Road 90,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003328,2077,Rectory Grove 25-27,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD003329,2078,Rosendale Road 132 Flat 1&2,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD003332,2079,Strathbrook Road 68,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003333,2080,Streatham Common North 50,ENST3,EX01,113,Existing street-property mapping; estate costs zero
+BD003334,2081,Virginia Walk 5&8,EB115,EB115,61,Council code match
+BD003335,2082,Virginia Walk 1 3 6 7 9 11 13 15 17,EB115,EB115,61,Council code match
+BD003336,2083,Templar Street 7 Flats Grd Fl &B,ENNL7,ENNL7,42,Council code match
+BD003587,2084,Tierney Road 4,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD003339,2085,Winslade Road 31a And 31b,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003341,2086,Amesbury Avenue 175-177,EA069,EA069,156,Council code match
+BD003346,2087,Sternhold Avenue 195-197,ENST1,EX01,150,Existing street-property mapping; estate costs zero
+BD003695,2088,Charles Barry Close (46-50),EB023,EB023,245,Council code match
+BD003343,2089,Charles Barry Close 54-59,EB023,EB023,245,Council code match
+BD003344,2090,Charles Barry Close 1-3,EB023,EB023,245,Council code match
+BD003348,2091,Charles Barry Close 19-21,EB023,EB023,245,Council code match
+BD003353,2092,Wynyard House 1-45,EA117,EA117,212,Council code match
+BD003354,2093,Albertina House 1-6,EA127,EA127,246,Council code match
+BD003355,2094,Walter House 1-3,EA127,EA127,246,Council code match
+BD003357,2095,St Johns Crescent 6 A B & C,ENBR2,ENBR2,65,Council code match
+BD003358,2096,St Johns Crescent 8 Flats A-C,ENBR2,ENBR2,65,Council code match
+BD003359,2097,St Johns Crescent Flats 10 A-C,ENBR2,ENBR2,65,Council code match
+BD003360,2098,St Johns Crescent 12 Flats A-C,ENBR2,ENBR2,65,Council code match
+BD003464,2099,St Johns Crescent 14 Flats 1-3,ENBR2,ENBR2,65,Council code match
+BD003361,2100," St Johns Crescent 16, Flats 1-3",ENBR2,ENBR2,65,Council code match
+BD003362,2101,St Johns Crescent 18 Flats 1-3,ENBR2,ENBR2,65,Council code match
+BD003466,2102,Vauxhall Grove 6 Flats A & B,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003363,2103,Wiltshire Road 74 A-D,EA127,EA127,246,Council code match
+BD003364,2104,Wiltshire Road 76 A-D,EA127,EA127,246,Council code match
+BD003382,2105,Acre Lane 67 Flat 1-3,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003387,2106,Plover House 1-28,EA056SV,EA056,58,Approved estate code alias
+BD003388,2107,Swift House 1-38,EA056SV,EA056,58,Approved estate code alias
+BD003390,2108,Keith Connor Close 1-5,EA051,EA051,15,Council code match
+BD003656,2109,Roberts House 1-6,EA131,EA131,104,Council code match
+BD003716,2110,Villa Road 21,ENBR2,ENBR2,65,Council code match
+BD003396,2111,Macaulay Road 1 Flats 1-5,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD003397,2112,Albert Square 7 Flats 1-4,ENCS2SV,EX01,,Existing street-property mapping; estate costs zero
+BD001675,2113,Alexandra Drive (4),ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD003401,2114,Arlingford Road 55,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD003402,2115,Brook Drive 28 & G/F 1st Fl & 1st/2nd Fl,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003403,2116,Concanon Street 35,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD003407,2117,Rita Road 3,ENCS1,EX01,219,Existing street-property mapping; estate costs zero
+BD003408,2118,Danbrook Road 37-39,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003410,2119,Kellett Road 38,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD003412,2120,Chaucer Road 8,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD003413,2121,Clapham Road 54 Flats 1 2&3,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003416,2122,Dulwich Road 15,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD003418,2123,Glenelg Road 37 A & B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003419,2124,Helix Road 7,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD003420,2125,Kellett Road 77 Flats 1-3,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD003423,2126,Knollys Road 68 - Flats 1&2,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD003424,2127,Loughborough Road 57 A+B,ENNL7,ENNL7,42,Council code match
+BD003426,2128,Oakden Street 16 Flat 1&2,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003428,2129,Vauxhall Grove 5,ENNL4,EX01,232,Existing street-property mapping; estate costs zero
+BD003429,2130,Victoria Crescent 60,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD003430,2131,Wincott Street 18,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD003432,2132,Littlebury Road 6-8,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD003433,2133,Eastlake Road 35 Flat 1 & 2,ENBR3,EX01,51,Existing street-property mapping; estate costs zero
+BD000977,2134,Knatchbull Road 79,ENNL7,ENNL7,42,Council code match
+BD003434,2135,Bedford Road 105 Flats 1&2,ENBR1,EX01,167,Existing street-property mapping; estate costs zero
+BD003438,2136,Glenelg Road 39 A & B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003439,2137,Leander Road 125,ENBR7,EX01,64,Existing street-property mapping; estate costs zero
+BD003440,2138,Bromfelde Road 62,ENCS4,EX01,24,Existing street-property mapping; estate costs zero
+BD003442,2139,Greyhound Lane 75 Flats 1&2,ENST4,EX01,108,Existing street-property mapping; estate costs zero
+BD003445,2140,Jasper Road 44,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD003446,2141,Jasper Road 42,ENNO5,EX01,145,Existing street-property mapping; estate costs zero
+BD003447,2142,Kellett Road 53 Flats 1-3,ENBR5,EX01,52,Existing street-property mapping; estate costs zero
+BD003448,2143,Hannen Road 6 1&2,ENNO2,EX01,88,Existing street-property mapping; estate costs zero
+BD003450,2144,Cornwall Square 1-24,EA087,EA087,228,Council code match
+BD003770,2145,Cornwall Square 42-49,EA087,EA087,228,Council code match
+BD003451,2146,Cornwall Square 50-57,EA087,EA087,228,Council code match
+BD003458,2147,Trent Road 63 A & B,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003522,2148,Rectory Grove 47&47a,ENCS5,EX01,20,Existing street-property mapping; estate costs zero
+BD003798,2149,Littlebury Road 22 & 24,ENCS6,EX01,22,Existing street-property mapping; estate costs zero
+BD003808,2150,Shrubbery Road 13 (Flat A & B),Non-Estate,EX01,,Existing street-property mapping; estate costs zero
+BD003792,2151,Beverstone Road 10,ENBR4,EX01,178,Existing street-property mapping; estate costs zero
+BD003794,2152,Dalmore Road 22,ENNO1,EX01,102,Existing street-property mapping; estate costs zero
+BD003796,2153,"Flodden Road 8, Flat B",ENNL6,EX01,66,Existing street-property mapping; estate costs zero
+BD003805,2154,Monkton Street 50,ENNL2,EX01,233,Existing street-property mapping; estate costs zero
+BD004042,2155,Gipsy Road 153 & 153a,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD003971,2156,Gipsy Road 155 & 155a,ENNO3,EX01,90,Existing street-property mapping; estate costs zero
+BD003984,2157,Dorset Road 136 - 150,ENSLB,EX01,249,Existing street-property mapping; estate costs zero
+BD000319,2158,Ilsley Court 1- 28,EA123,EA123,34,Council code match
+BD001900,2159,Amesbury Avenue 114-116,EA069,EA069,156,Council code match
+BD003078,2160,Sturminster House 1-14,EA102,EA102,238,Council code match
